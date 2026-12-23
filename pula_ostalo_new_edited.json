@@ -1,0 +1,1629 @@
+[
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Mletačka utvrda",
+            "tags": ["fortress", "historic", "panoramic_view", "city_center", "events", "concerts"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Valmarin",
+            "tags": ["fortress", "hilltop", "historic", "closed_area", "panoramic_view"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Bourguignon",
+            "tags": ["fortress", "historic", "coastal", "events", "military_history"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Utvrda Marie Louise",
+            "tags": ["fortress", "historic", "coastal", "panoramic_view", "military_history"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Punta Christo",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "underground",
+                "events",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Monte Munide",
+            "tags": ["fortress", "historic", "hilltop", "military_history"]
+        }
+    },
+    {
+        "type": "camp_site",
+        "properties": {
+            "name": "Camp Brioni",
+            "tags": ["camp", "seaside", "beach", "family_friendly", "sports"]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Bizantinski kastrum",
+            "tags": ["archeological_site", "national_park", "historic", "ruins", "roman", "island"]
+        }
+    },
+    {
+        "type": "zoo",
+        "properties": {
+            "name": "Safari park",
+            "tags": ["safari_park", "zoo", "national_park", "family_friendly", "animals", "island"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Valerijin park",
+            "tags": ["park", "historic", "city_center", "pet_friendly", "near_attractions"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Arena Pula",
+            "tags": [
+                "amphitheatre",
+                "historic",
+                "roman",
+                "city_center",
+                "landmark",
+                "events",
+                "concerts"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort San Giorgio",
+            "tags": ["fortress", "historic", "hilltop", "military_history"]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Augustov Hram",
+            "tags": ["temple", "roman", "historic", "landmark", "city_center"]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Muzej / galerija - Crkva Srca Isusova i Marijina (Sveta Srca)",
+            "tags": ["gallery", "museum", "historic", "city_center", "events"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park grada Graza",
+            "tags": [
+                "park",
+                "city_center",
+                "family_friendly",
+                "pet_friendly",
+                "historic",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Verudella",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "aquarium",
+                "military_history",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Greenhill",
+            "tags": ["apartment", "city_center", "family_friendly", "free_parking", "garden"]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Arheološki muzej Istre",
+            "tags": ["museum", "archeology", "historic", "city_center"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Amfiteatar",
+            "tags": ["hotel", "city_center", "restaurant", "near_attractions"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Franje Josipa I.",
+            "tags": [
+                "park",
+                "historic",
+                "family_friendly",
+                "city_center",
+                "playground",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Monte Zaro",
+            "tags": [
+                "park",
+                "historic",
+                "hilltop",
+                "observatory",
+                "city_center",
+                "family_friendly",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Titov park",
+            "tags": [
+                "park",
+                "city_center",
+                "memorial",
+                "events",
+                "historic",
+                "family_friendly",
+                "playground",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park kralja Petra Krešimira IV",
+            "tags": ["park", "historic", "roman", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Utvrda Monvidal",
+            "tags": ["fortress", "historic", "hilltop", "military_history", "closed_area"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Scaletta",
+            "tags": ["hotel", "city_center", "free_parking", "near_attractions"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Mladenaca",
+            "tags": ["park", "city_center", "family_friendly", "memorial", "near_attractions"]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Hostel Joyce",
+            "tags": ["hostel", "city_center", "near_attractions", "historic"]
+        }
+    },
+    {
+        "type": "gallery",
+        "properties": {
+            "name": "Galerija C8",
+            "tags": ["gallery", "museum", "archeology", "city_center", "wheelchair_accessible"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Casoni Vecchi",
+            "tags": ["fortress", "historic", "hilltop", "military_history", "closed_area"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Pula",
+            "tags": ["hotel", "near_beach", "family_friendly", "free_parking", "pet_friendly"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Mornarički Park",
+            "tags": ["park", "historic", "family_friendly", "playground"]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "MONTE ZARO",
+            "tags": ["hostel", "city_center", "free_parking", "family_friendly"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Villa Carla",
+            "tags": [
+                "apartment",
+                "hotel",
+                "near_beach",
+                "pool",
+                "pet_friendly",
+                "free_parking",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Hostel Art & Joy",
+            "tags": ["hostel", "free_parking", "garden", "family_friendly"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Huguesov park",
+            "tags": ["park", "city_center", "memorial", "historic", "family_friendly"]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartmani Pula Arena",
+            "tags": ["apartment", "city_center", "near_attractions", "family_friendly"]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "SWEET APARTMENT TONY",
+            "tags": ["apartment", "free_parking", "family_friendly"]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Fortin-Apartments Stinjan",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartments Villa Bubi",
+            "tags": [
+                "apartment",
+                "near_beach",
+                "free_parking",
+                "pet_friendly",
+                "family_friendly",
+                "wheelchair_accessible"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Park Plaza Arena Pula",
+            "tags": [
+                "hotel",
+                "coastal",
+                "near_beach",
+                "pool",
+                "wellness",
+                "free_parking",
+                "family_friendly",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "camp_site",
+        "properties": {
+            "name": "Arena Stoja",
+            "tags": ["camp", "family_friendly", "coastal", "near_beach", "pet_friendly"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park žrtava fašizma",
+            "tags": ["park", "family_friendly", "playground"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Turtian",
+            "tags": ["fortress", "historic", "hilltop", "military_history", "closed_area"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park pod Arenom",
+            "tags": ["park", "historic", "near_attractions", "city_center"]
+        }
+    },
+    {
+        "type": "monument",
+        "properties": {
+            "name": "Slavoluk Sergijevaca",
+            "tags": ["monument", "roman", "historic", "landmark", "city_center"]
+        }
+    },
+    {
+        "type": "city_gate",
+        "properties": {
+            "name": "Dvojna vrata",
+            "tags": ["city_gate", "monument", "roman", "historic", "city_center", "landmark"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Grand Hotel Brioni Pula",
+            "tags": ["hotel", "coastal", "near_beach", "pool", "family_friendly"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park kralja Zvonimira",
+            "tags": ["park", "city_center", "playground", "family_friendly", "memorial"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Ovine",
+            "tags": ["fortress", "historic", "military_history", "coastal"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Sergio Endrigo",
+            "tags": ["park", "memorial", "near_attractions", "city_center"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park žrtava Vergarole",
+            "tags": ["park", "memorial", "historic", "monument", "remembrance", "city_center"]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Art Hostel Pipištrelo",
+            "tags": [
+                "hostel",
+                "city_center",
+                "family_friendly",
+                "pet_friendly",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "crkva sv. Marije",
+            "tags": null
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Havajska",
+            "tags": ["beach", "pebble", "crowdy"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Borcima narodnooslobodilačke borbe i žrtvama fašizma 1941-1945",
+            "tags": ["artwork", "monument", "memorial", "sculpture", "historic", "city_center"]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "HI Hostel Pula",
+            "tags": ["hostel", "coastal", "near_beach", "free_parking", "family_friendly"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Tegetthoff",
+            "tags": [
+                "fortress",
+                "historic",
+                "military_history",
+                "coastal",
+                "closed_area",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Ambrela Beach",
+            "tags": ["beach", "pebble", "crowdy", "family_friendly"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Battery San Giovanni",
+            "tags": ["fortress", "historic", "coastal", "military_history"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Neptun",
+            "tags": ["hotel", "national_park", "historic", "family_friendly", "island"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Karmen",
+            "tags": [
+                "hotel",
+                "national_park",
+                "island",
+                "historic",
+                "coastal",
+                "near_beach",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Čamčarnica",
+            "tags": ["museum", "national_park", "island", "historic", "family_friendly"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Kupelwieserov mir",
+            "tags": null
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Rimska vila u uvali Verige",
+            "tags": [
+                "archeological_site",
+                "roman",
+                "historic",
+                "national_park",
+                "island",
+                "landmark"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Vila Lovorka",
+            "tags": [
+                "hotel",
+                "villa",
+                "national_park",
+                "island",
+                "garden",
+                "family_friendly",
+                "coastal",
+                "near_beach"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Vila Dubravka",
+            "tags": [
+                "hotel",
+                "villa",
+                "national_park",
+                "island",
+                "pool",
+                "coastal",
+                "near_beach",
+                "family_friendly",
+                "pet_friendly"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Vila Primorka",
+            "tags": [
+                "hotel",
+                "villa",
+                "national_park",
+                "island",
+                "family_friendly",
+                "pet_friendly",
+                "coastal",
+                "near_beach",
+                "historic"
+            ]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Brioni",
+            "tags": ["beach", "family_friendly", "pebble", "concrete", "rocky"]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Fort Stoja",
+            "tags": ["fortress", "historic", "coastal", "military_history", "closed_area"]
+        }
+    },
+    {
+        "type": "fountain",
+        "properties": {
+            "name": "Maketa Pule",
+            "tags": [
+                "tactile_model",
+                "city_center",
+                "interactive",
+                "family_friendly",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Park Plaza Histria Pula",
+            "tags": ["hotel", "coastal", "near_beach", "free_parking", "pool", "family_friendly"]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Fort Peneda",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history",
+                "national_park",
+                "island",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "marina",
+        "properties": {
+            "name": "ACI Marina Pula",
+            "tags": ["marina", "city_center", "restaurant", "near_attractions"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT MUDROSTI I ZNANJA",
+            "tags": ["attraction", "labyrinth", "meditative", "nature", "stone"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT POVEZANOSTI",
+            "tags": ["attraction", "labyrinth", "meditative", "nature", "stone"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT ENERGIJE",
+            "tags": ["attraction", "labyrinth", "meditative", "nature", "stone"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT OSJEĆAJA",
+            "tags": ["attraction", "labyrinth", "meditative", "nature", "stone"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT MOĆI",
+            "tags": ["attraction", "labyrinth", "meditative", "nature", "stone"]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Istarski magarac",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Istarsko govedo - Boškarin",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Otisci stopala dinosaura",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Stara maslina (ulika)",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Istarska ovca",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Rimska vila u uvali Verige",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Čamačarnica, 1902.g.",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Koza",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Etno park",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Stara maslina (ulika)",
+            "tags": ["attraction", "ancient", "mediterranean", "national_park", "nature"]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Bizantinski kastrum",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Agripinina kuća",
+            "tags": ["archeological_site", "roman", "historic", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "aquarium",
+        "properties": {
+            "name": "Aquarium Pula",
+            "tags": ["aquarium", "fortress", "family_friendly", "historic", "near_beach"]
+        }
+    },
+    {
+        "type": "camp_site",
+        "properties": {
+            "name": "Fratarski",
+            "tags": ["camp", "island", "family_friendly", "nature"]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Zlatićev trg",
+            "tags": ["park", "family_friendly"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Brioni Minor",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history",
+                "national_park",
+                "island",
+                "events"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Malo rimsko kazalište",
+            "tags": [
+                "archaeological_site",
+                "roman",
+                "historic",
+                "events",
+                "concerts",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Tvrđava Muzil",
+            "tags": ["fortress", "historic", "hilltop", "coastal", "military_history"]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Utvrda San Michele",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history",
+                "closed_area",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Grosso",
+            "tags": ["fortress", "historic", "hilltop", "military_history"]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "ruševine Hidrobaze",
+            "tags": ["ruins", "historic", "near_beach"]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Fort Kaiser Franz",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history",
+                "island",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "yes",
+        "properties": {
+            "name": "Batterie Grosso",
+            "tags": "gun_emplacement"
+        }
+    },
+    {
+        "type": "playground",
+        "properties": {
+            "name": "Dječje igralište Viška ulica",
+            "tags": ["playground", "family_friendly", "near_attractions"]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Lost Beach",
+            "tags": ["beach", "sandy", "pet_friendly", "nature", "family_friendly"]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Povijesni i pomorski muzej Istre",
+            "tags": ["museum", "historic", "city_center", "fortress", "family_friendly"]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Plaža Jupiter",
+            "tags": ["beach", "island", "stone", "paved", "national_park", "family_friendly"]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Plaža Saluga",
+            "tags": [
+                "beach",
+                "family_friendly",
+                "national_park",
+                "sand",
+                "paved",
+                "playground",
+                "island",
+                "wheelchair_accessible"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Verudela Art Park",
+            "tags": ["park", "sculpture", "family_friendly", "near_beach"]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Tourist Info Centre",
+            "tags": ["information", "office", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Fort Valmaggiore",
+            "tags": ["fortress", "historic", "military_history", "near_beach"]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Mozaik - Kažnjavanje Dirke",
+            "tags": ["archeological_site", "roman", "historic", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "city_gate",
+        "properties": {
+            "name": "Herkulova vrata",
+            "tags": ["city_gate", "monument", "roman", "historic", "city_center", "landmark"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Stara parna lokomotiva",
+            "tags": ["attraction", "historic", "industrial"]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "MEMO Museum of good Memories",
+            "tags": ["museum", "interactive", "family_friendly", "near_attractions", "city_center"]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Vergarolla 18.8.1946 13h",
+            "tags": "stone"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "1.1.1951",
+            "tags": null
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Zerostrasse",
+            "tags": [
+                "museum",
+                "historic",
+                "military_history",
+                "city_center",
+                "near_attractions",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "James Joyce",
+            "tags": [
+                "artwork",
+                "statue",
+                "historic",
+                "city_center",
+                "landmark",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Arena Pula",
+            "tags": null
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Arsenal",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Omir Bed & Breakfast",
+            "tags": ["hotel", "city_center", "near_attractions", "pet_friendly", "family_friendly"]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Antonio Smareglia",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Spomenik streljanim mornarima",
+            "tags": [
+                "sculpture",
+                "monument",
+                "memorial",
+                "historic",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Rimski bunar",
+            "tags": "water_well"
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Grobljanska crkva sv. Antuna",
+            "tags": ["ruins", "historic", "church", "national_park", "island"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Josip Broz Tito",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Jurica Kalac",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Tonka Lorencin",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Olga Ban",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Giulio Revelante",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Ruža Petrović",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Vladimir Gortan",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Ivan Jadreško",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Neven Kirac",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Slavko Grubiša",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "viewpoint",
+        "properties": {
+            "name": "Vidikovac Javornik",
+            "tags": ["viewpoint", "national_park", "island", "historic", "nature"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Majčina ljubav",
+            "tags": "sculpture"
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Sfinga Verudela",
+            "tags": ["apartment", "near_beach", "free_parking", "family_friendly"]
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Villa Nicole",
+            "tags": [
+                "guest_house",
+                "villa",
+                "pool",
+                "wellness",
+                "family_friendly",
+                "free_parking",
+                "pet_friendly",
+                "garden"
+            ]
+        }
+    },
+    {
+        "type": "viewpoint",
+        "properties": {
+            "name": "Cliff Diving",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Mar Mar Apartments",
+            "tags": ["apartment", "free_parking", "family_friendly"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Juraj Dobrila",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Matko Laginja",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Poginulim braniteljima u Domovinskom ratu",
+            "tags": "sculpture"
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Hostel Enjoy",
+            "tags": null
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Istrian Olive Oil Museum",
+            "tags": ["museum", "interactive", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Avion-vjetrokaz",
+            "tags": ["attraction", "aviation"]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Batterie Zonchi",
+            "tags": "defensive"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Četiri elementa",
+            "tags": ["memorial", "sculpture", "near_beach", "coastal"]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Spomenik Vladimiru Gortanu",
+            "tags": ["sculpture", "memorial", "monument", "historic", "near_beach", "coastal"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Titov Cadillac",
+            "tags": ["attraction", "museum", "national_park", "historic", "island"]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Bazilika sv. Marije",
+            "tags": null
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Il nostro giornale",
+            "tags": "plaque"
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "kayak tours | pulsevents.hr",
+            "tags": ["attraction", "kayaking", "coastal"]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Spomenik radnicima brodogradilišta",
+            "tags": ["sculpture", "memorial", "artwork", "monument", "historic", "coastal"]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Baretini - Studio Lungomare",
+            "tags": ["apartment", "near_beach", "free_parking"]
+        }
+    },
+    {
+        "type": "sport",
+        "properties": {
+            "name": "Kayak Centar Pula",
+            "tags": ["sports", "kayaking", "coastal", "family_friendly"]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Sign For Bottlenose Dolpin",
+            "tags": "guidepost"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Paula von Preradović",
+            "tags": ["plaque", "memorial", "historic"]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Tumul od kamenih ploča",
+            "tags": "tumulus"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Žena s mijehom",
+            "tags": ["artwork", "sculpture", "island", "national_park", "monument"]
+        }
+    },
+    {
+        "type": "zoo",
+        "properties": {
+            "name": "Fazanerija",
+            "tags": ["zoo", "animals", "family_friendly", "national_park", "island"]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Robert Koch",
+            "tags": ["memorial", "plaque", "national_park", "island"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Josip Broz Tito",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "playground",
+        "properties": {
+            "name": "McDonald's PlayPlace",
+            "tags": ["playground", "family_friendly"]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Studio 7even Ground Floor",
+            "tags": ["apartment", "family_friendly", "free_parking"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Spomenik Sonyju",
+            "tags": ["sculpture", "memorial", "national_park", "island"]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Tragovi dinosaura",
+            "tags": [
+                "attraction",
+                "geopaleontological_site",
+                "prehistoric",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Golub mira",
+            "tags": ["artwork", "sculpture", "memorial", "national_park", "island"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "In vivo veritas",
+            "tags": "statue"
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Vea Histria Apartments Pula",
+            "tags": ["apartment", "family_friendly"]
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Apartment Sunčica",
+            "tags": ["apartment", "family_friendly", "garden", "free_parking", "playground"]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Rimski mauzolej",
+            "tags": ["archaeological_site", "roman", "ancient", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Marko Marulić",
+            "tags": ["statue", "sculpture", "monument", "park", "artwork", "city_center"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Park Plaza Verudela",
+            "tags": [
+                "resort",
+                "apartments",
+                "family_friendly",
+                "pool",
+                "near_beach",
+                "free_parking",
+                "coastal"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Četvrt Sv. Teodora u Puli",
+            "tags": [
+                "board",
+                "archaeological_site",
+                "historic",
+                "city_center",
+                "near_attractions",
+                "roman"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Ciklame",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Lino Mariani",
+            "tags": ["bust", "memorial", "historic", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Sol Garden - Hostel with a Soul",
+            "tags": ["hostel", "near_attractions"]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Brončanodobna nekropola",
+            "tags": null
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Labirintski ulaz u Gradinu",
+            "tags": null
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Brončanodobna gradina",
+            "tags": null
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Vidikovac Opatija (ostaci)",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartment Falu",
+            "tags": ["apartment", "family_friendly", "pool", "playground", "free_parking"]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartments Antons",
+            "tags": ["apartment", "adults_only", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Mate Parlov",
+            "tags": ["sculpture", "statue", "monument", "city_center", "near_attractions"]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Ribarska Koliba Resort",
+            "tags": [
+                "hotel",
+                "resort",
+                "coastal",
+                "family_friendly",
+                "free_parking",
+                "pool",
+                "restaurant",
+                "events"
+            ]
+        }
+    },
+    {
+        "type": "ship",
+        "properties": {
+            "name": "Lugi",
+            "tags": null
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Staza 308 Route",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Modo",
+            "tags": [
+                "hotel",
+                "seaside",
+                "near_beach",
+                "family_friendly",
+                "free_parking",
+                "restaurant"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartman Elis",
+            "tags": null
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Villa 109",
+            "tags": null
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Villa 116",
+            "tags": null
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Jírovcová - Štinjan",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Funcic Apartments",
+            "tags": ["apartment", "pool", "family_friendly", "garden", "free_parking"]
+        }
+    },
+    {
+        "type": "chalet",
+        "properties": {
+            "name": "Villa Elite",
+            "tags": [
+                "chalet",
+                "villa",
+                "pool",
+                "family_friendly",
+                "free_parking",
+                "near_beach",
+                "playground"
+            ]
+        }
+    }
+]

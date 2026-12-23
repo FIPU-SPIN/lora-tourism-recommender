@@ -1,0 +1,21 @@
+# Only the files listed here may go to GitHub. Everything else in this folder stays local.
+*
+!.gitignore
+!retrieve_shared.py
+!build_prompts.py
+!run_inference_v3.py
+!check_finished.py
+!check_responses_v3.py
+!table_checks.py
+!compare_runs.py
+!table7_intervals.py
+!table10_grouped.py
+# settings of the six configurations (full run)
+!results_inference_v3/
+results_inference_v3/*
+!results_inference_v3/full/
+results_inference_v3/full/*
+!results_inference_v3/full/settings_*.json
+# new responses, cleaned copies
+!responses/
+!responses/responses_*.jsonl

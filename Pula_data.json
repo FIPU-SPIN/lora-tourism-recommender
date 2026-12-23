@@ -1,0 +1,2106 @@
+[
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "wine", "vegetarian"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Gina",
+            "phone": "+385 98 254 421",
+            "opening_hours": "Mo-Su 13:00-23:00",
+            "addr:housenumber": "23",
+            "addr:street": "Stoja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "grill", "gluten_free", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Kažun",
+            "phone": "+385 52 223 184",
+            "opening_hours": "Mo off; Tu-Su 11:00-22:00",
+            "addr:housenumber": "31",
+            "addr:street": "Cesta Prekomorskih Brigada",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["regional", "italian", "mediterranean", "meat", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Amfiteatar",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": "6",
+            "addr:street": "Amfiteatarska",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Scaletta",
+            "phone": "+385 52 541 599",
+            "opening_hours": null,
+            "addr:housenumber": "26",
+            "addr:street": "Flavijevska",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["international", "barbecue", "grill", "burgers", "meat", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Smoked",
+            "phone": "+385 91 510 2567",
+            "opening_hours": "Mo-Su 09:00-23:00",
+            "addr:housenumber": "67",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "ice_cream", "cocktails", "vegan", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Giardino Bar",
+            "phone": "+385 99 403 4680",
+            "opening_hours": "Mo-Fr 07:00-24:00; Sa 07:00-01:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Giardini",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "gluten_free", "italian", "salads", "vegetarian", "desserts"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Asterix",
+            "phone": "+385 52 223 680",
+            "opening_hours": "Mo 10:00-22:00; Tu off; We-Su 10:00-22:00",
+            "addr:housenumber": "11",
+            "addr:street": "Piranesijev prilaz",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "sandwiches",
+                "salads",
+                "seafood",
+                "vegetarian",
+                "desserts",
+                "pancakes"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Sandwich Club",
+            "phone": "+385 52 386 182",
+            "opening_hours": "Mo-Sa 09:00-22:00; Su off",
+            "addr:housenumber": "4",
+            "addr:street": "Sisplac",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["balkan", "grill", "barbecue", "burgers", "meat", "beer"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bistro Odisej",
+            "phone": "+385 52 223 288",
+            "opening_hours": "Mo-Fr 08:00-23:00; Sa-Su 09:00-23:00",
+            "addr:housenumber": "7",
+            "addr:street": "Arsenalska",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["croatian", "local", "seafood", "grill"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bistro Cementara",
+            "phone": "+385 99 835 2503",
+            "opening_hours": "Mo-Sa 09:00-17:00; Su off",
+            "addr:housenumber": "4",
+            "addr:street": "Revelanteova",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "italian", "pasta", "desserts", "grill", "meat"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Diego",
+            "phone": "+385 52 218 812",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa 13:00-22:00; Su 13:00-23:00",
+            "addr:housenumber": "23",
+            "addr:street": "De Franceschijeva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "truffles",
+                "wine",
+                "desserts",
+                "gluten_free",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Boccaporta",
+            "phone": "+385 52 506 266",
+            "opening_hours": "Mo-Sa 11:00-23:00; Su 12:00-22:00",
+            "addr:housenumber": "18",
+            "addr:street": "Dolinka",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "italian", "balkan", "pasta", "salads", "grill", "meat"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Marco Polo",
+            "phone": "+385 52 394 400",
+            "opening_hours": "Mo-Su 08:00-23:00",
+            "addr:housenumber": "43",
+            "addr:street": "Marulićeva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "pasta", "italian", "seafood", "desserts"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Tivoli",
+            "phone": "+385 52 508 000",
+            "opening_hours": "Mo off; Tu-Th 14:00-23:00; Fr-Su 10:00-23:00",
+            "addr:housenumber": "1",
+            "addr:street": "Veli vrh",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["seafood", "pasta", "meat", "istrian", "mediterranean"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant Oaza",
+            "phone": "+385 99 455 7000",
+            "opening_hours": "Mo-Sa 10:00-16:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Paduljski put",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "neapolitan_pizza", "italian", "pasta", "desserts", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Samantha",
+            "phone": "+385 52 520 100",
+            "opening_hours": "Mo-Fr 09:00-22:00; Sa-Su 13:00-22:00",
+            "addr:housenumber": "11",
+            "addr:street": "Labinska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Bufet Otok Veruda",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Fratarski otok",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "cocktails",
+                "coffee",
+                "desserts",
+                "wine"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Yacht Restaurant & Lounge Bar",
+            "phone": "+385 91 633 3359",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "addr:housenumber": "17",
+            "addr:street": "Verudela",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Bar Cuba Libre",
+            "phone": null,
+            "opening_hours": "Mo-Su 07:00-24:00",
+            "addr:housenumber": "20",
+            "addr:street": "Cesta Prekomorskih Brigada",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "pasta", "seafood", "desserts", "italian", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Pomodoro",
+            "phone": "+385 52 218 093",
+            "opening_hours": "Mo-Sa 10:00-23:00; Su 12:00-23:00",
+            "addr:housenumber": "4",
+            "addr:street": "Ulica Sergijevaca",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "croatian",
+                "pizza",
+                "grill",
+                "seafood",
+                "pancakes",
+                "gluten_free",
+                "vegetarian",
+                "desserts"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Jupiter",
+            "phone": "+385 52 214 333",
+            "opening_hours": "Mo-Sa 12:00-23:00; Su 13:00-23:00",
+            "addr:housenumber": "42",
+            "addr:street": "Castropola",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": "regional;pizza",
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Istrijanka",
+            "phone": null,
+            "opening_hours": "Mo-Su 09:00-21:00",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["burgers", "fries", "desserts", "coffee", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "McDonald's",
+            "phone": "+385 52 496 476",
+            "opening_hours": "Mo-Su 07:00-24:00",
+            "addr:housenumber": "101",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Kavarna Brioni",
+            "phone": null,
+            "opening_hours": "7:00-24:00",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Bistro Plaža",
+            "phone": null,
+            "opening_hours": "Mo-Su 10:00-18:30",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restoran Neptun",
+            "phone": null,
+            "opening_hours": "07:00-10:00, 12:00-19:00, 19:00-21:30",
+            "addr:housenumber": null,
+            "addr:street": "Brijuni",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Restoran Carmen",
+            "phone": "+385 52 556 272",
+            "opening_hours": "18:00-24:00",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Mediteran",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "wine", "cocktails", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Sirena",
+            "phone": null,
+            "opening_hours": "Mo-Fr 08:00-24:00; Sa-Su 09:00-24:00",
+            "addr:housenumber": "12",
+            "addr:street": "Forum",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "pasta", "wine", "cocktails", "hotel_restaurant"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Vela Nera",
+            "phone": "+385 52 300 620",
+            "opening_hours": null,
+            "addr:housenumber": "3b",
+            "addr:street": "Franje Mošnja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pizza",
+                "pasta",
+                "grill",
+                "meat",
+                "cocktails",
+                "coffee"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "E&D lounge",
+            "phone": "+385 52 213404",
+            "opening_hours": "Mo-Su 09:00-24:00",
+            "addr:housenumber": "22",
+            "addr:street": "Verudela",
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "La Barca",
+            "phone": "+385981788365",
+            "opening_hours": "Mo-Su 10:00-24:00",
+            "addr:housenumber": "8a",
+            "addr:street": "Verudela",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "grill", "seafood", "meat"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Galeb",
+            "phone": "+385 52 386 361",
+            "opening_hours": "Mo off; Tu-Su 10:00-21:00",
+            "addr:housenumber": "37",
+            "addr:street": "Osječka",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "italian",
+                "pasta",
+                "meat",
+                "seafood",
+                "cocktails",
+                "wine",
+                "desserts",
+                "gluten_free",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Corso",
+            "phone": "+385 95 735 5452",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "addr:housenumber": "1",
+            "addr:street": "Giardini",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "beer", "music", "city_center"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Rock Caffe",
+            "phone": "+385 52 210 975",
+            "opening_hours": "Mo-Th 08:00-12:00; Fr 08:00-02:00; Sa 10:00-24:00, Su 10:00-23:00",
+            "addr:housenumber": "8",
+            "addr:street": "Scalierova",
+            "price": "low"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["burgers", "sandwiches", "fries", "salads", "city_center"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Tanja 3",
+            "phone": "+385 52 210 333",
+            "opening_hours": "Mo-Sa 09:00-24:00; Su 10:00-24:00",
+            "addr:housenumber": "5",
+            "addr:street": "Dubrovačke bratovštine",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["burgers", "sandwiches", "salads", "vegetarian", "city_center"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Green",
+            "phone": "+385 52 356 444",
+            "opening_hours": "Mo-Fr 10:00-22:00; Su 14:00-22:00",
+            "addr:housenumber": "4",
+            "addr:street": "Scalierova",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["international", "mediterranean", "seafood", "wine", "desserts"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Ribarska Koliba",
+            "phone": "+385 99 499 1306",
+            "opening_hours": "Mo off; Tu-Th 13:00-20:00; Fr-Sa 13:00-21:00; Su 13:00-20:00",
+            "addr:housenumber": "3",
+            "addr:street": "Verudela",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["hotel_restaurant", "mediterranean", "seafood", "vegetarian", "wine"],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Milan",
+            "phone": "+385 52 300 200",
+            "opening_hours": null,
+            "addr:housenumber": "4",
+            "addr:street": "Stoja",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "smoothies", "desserts", "gluten_free", "vegan"],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Cafe Frei",
+            "phone": null,
+            "opening_hours": "Mo-Sa 07:00-21:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Jurja Žakna",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar Cedar",
+            "phone": "+385 34 872 624",
+            "opening_hours": "Mo-Su 08:00-24:00",
+            "addr:housenumber": "40",
+            "addr:street": "Kandlerova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["grill", "steak", "wine", "seafood", "vegetarian", "music", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Gaucho",
+            "phone": "+385 52 418 145",
+            "opening_hours": "Mo off; Tu-Su 13:00-22:00",
+            "addr:housenumber": "10",
+            "addr:street": "Porta Stovagnaga",
+            "price": "high"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["seafood", "burgers", "grill", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "69 Food",
+            "phone": "+385 97 610 5322",
+            "opening_hours": "Mo 12:00-21:00; Tu off; We-Su 12:00-21:00",
+            "addr:housenumber": "18",
+            "addr:street": "Sergijevaca",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "steak", "pasta", "wine", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Veritas Food & Wine",
+            "phone": "+385 97 656 3627",
+            "opening_hours": "Mo-Su 10:00-23:00",
+            "addr:housenumber": "14",
+            "addr:street": "Maksimijanova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": "bakery",
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Forum",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Flaciusova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "italian",
+                "seafood",
+                "pasta",
+                "pizza",
+                "grill",
+                "burgers",
+                "meat",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": false,
+            "name": "Old City",
+            "phone": "+385 52 222 944",
+            "opening_hours": "Mo-Fr 06:30-02:30; Sa 07:00-02:00; Su 08:30-2:30",
+            "addr:housenumber": "1",
+            "addr:street": "Danteov trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "grill", "seafood", "pasta"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant & Bar Gardelin",
+            "phone": "+385 52 534 618",
+            "opening_hours": "Mo 09:00-21:30; Tu-We 10:00-21:30; Th-Sa 10:00-21:00; Su off ",
+            "addr:housenumber": "2",
+            "addr:street": "Paduljski put",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "seafood",
+                "pasta",
+                "vegetarian",
+                "vegan",
+                "wine",
+                "desserts",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Padela",
+            "phone": "+385 91 6085 632",
+            "opening_hours": "Mo-Su 09:00-22:00",
+            "addr:housenumber": "2",
+            "addr:street": "Riva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "pub", "beer", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bounty",
+            "phone": "+385 52 218 088",
+            "opening_hours": "Mo-Su 07:00-23:00",
+            "addr:housenumber": "8",
+            "addr:street": "Veronska",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "cocktails", "beer", "music"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cinderela",
+            "phone": "+385 52 540 777",
+            "opening_hours": "Mo-Sa 07:00-24:00; Su off",
+            "addr:housenumber": "23A",
+            "addr:street": "Pazinska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "desserts", "ice_cream", "sandwiches", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Milan 1967",
+            "phone": "+385 52 383 296",
+            "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su off",
+            "addr:housenumber": null,
+            "addr:street": "Trg 1. Svibnja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "meat",
+                "wine",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Kantina",
+            "phone": "+385 52 214 054",
+            "opening_hours": "Mo-Sa 07:00-23:00",
+            "addr:housenumber": "16",
+            "addr:street": "Flanatička",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["chinese", "asian", "meat", "seafood", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Peking",
+            "phone": "+385 52 392 256",
+            "opening_hours": "Mo-Su 12:00-23:00",
+            "addr:housenumber": "21",
+            "addr:street": "Monte Paradiso",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "fish", "pasta", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "MORE fish-food",
+            "phone": "+385 52 211 549",
+            "opening_hours": "Mo-Sa 11:00-17:00; Su off",
+            "addr:housenumber": "47",
+            "addr:street": "Rizzijeva",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["croatian", "pizza", "grill", "seafood", "pasta", "meat", "desserts", "wine"],
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Da Bruno",
+            "phone": "+385 95 529 0619",
+            "opening_hours": "Mo-Su 11:00-23:30",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "grill",
+                "pizza",
+                "pasta",
+                "burgers",
+                "salads",
+                "desserts"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Bistro Oliva",
+            "phone": "+385 52 590 781",
+            "opening_hours": "Mo-Su 10:00-20:00",
+            "addr:housenumber": null,
+            "addr:street": "Verudela",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "ice_cream", "beer", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar San Antonio",
+            "phone": "+385 98 924 4222",
+            "opening_hours": "Mo-Su 07:00-23:00",
+            "addr:housenumber": "24",
+            "addr:street": "Scalierova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "grill", "meat", "vegetarian", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Dva ferala",
+            "phone": "+385 52 223 365",
+            "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 09:00-24:00",
+            "addr:housenumber": "32",
+            "addr:street": "Kandlerova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["vegetarian", "self_service", "daily_menu"],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Biberon Fine Food",
+            "phone": "+385 99 731 0226",
+            "opening_hours": "Mo-Sa 09:30-18:00; Su off",
+            "addr:housenumber": "1",
+            "addr:street": "Šijanska cesta",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["salads", "wok", "desserts", "vegetarian", "vegan", "gluten_free"],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Mini Mini Street Food",
+            "phone": "+385 99 445 6190",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa-Su off",
+            "addr:housenumber": "12",
+            "addr:street": "Mletačka",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "croatian",
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "grill",
+                "meat",
+                "wine",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant Karlo",
+            "phone": "+385 98 187 5890",
+            "opening_hours": "Mo-Su 10:00-23:00",
+            "addr:housenumber": "28",
+            "addr:street": "Stoja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "brunch", "breakfast", "burgers", "desserts", "cocktails"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cabahia",
+            "phone": "+385 91 640 6330",
+            "opening_hours": "Mo-Sa 07:30-24:00; Su 09:00-23:00",
+            "addr:housenumber": "4",
+            "addr:street": "Širolina",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "pub",
+        "properties": {
+            "tags": ["coffee", "cocktails", "beer", "burgers", "fries", "seafood"],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Big Mama Beachbar",
+            "phone": "+385 95 581 0900",
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Valovine",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "ice_cream", "cocktails", "sandwiches", "desserts", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Kukuriku",
+            "phone": "+385 52 210 498",
+            "opening_hours": "Mo-Th 07:00-23:00; Fr-Sa 07:00-24:00; Su 07:30-23:00",
+            "addr:housenumber": "7",
+            "addr:street": "Istarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["istrian", "croatian", "seafood", "meat"],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Vodnjanka - Trattoria",
+            "phone": "+385 98 175 7343",
+            "opening_hours": "Mo off; Tu-Sa 13:00-22-00; Su off",
+            "addr:housenumber": "4",
+            "addr:street": "Dinka Vitezića",
+            "price": "high"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["burgers", "sandwiches", "fries", "ice_cream", "coffee"],
+            "outdoor_seating": true,
+            "indoor_seating": false,
+            "name": "Stoja Fast Food",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Stoja",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "vegetarian", "pasta", "grill"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Admiral",
+            "phone": "+385 97 744 7461",
+            "opening_hours": null,
+            "addr:housenumber": "2",
+            "addr:street": "Jelušićev prilaz",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "pasta", "vegetarian", "gluten_free"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Farabuto",
+            "phone": "+385 52 386 074",
+            "opening_hours": "Mo-Th 12:00-22:00; Fri-Sa 12:00-23:00; Su off",
+            "addr:housenumber": "15",
+            "addr:street": "Sisplac",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "cocktails", "beer", "wine", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar Uliks",
+            "phone": "+385 52 219 158",
+            "opening_hours": "Mo-Su 07:00-02:00",
+            "addr:housenumber": "1",
+            "addr:street": "Trg Portarata",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "desserts", "pancakes", "cakes", "sandwiches"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cookie",
+            "phone": null,
+            "opening_hours": "Mo-Su 09:00-22:00",
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["balkan", "coffee", "beer", "city_center"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Caffe Bar AS",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": "39",
+            "addr:street": "Nikole Tesle",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["balkan", "grill", "barbecue", "meat", "cevapi"],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Kod Kadre",
+            "phone": "+385 91 637 0470",
+            "opening_hours": "Mo-Sa 10:00-22:00; Su off",
+            "addr:housenumber": "50A",
+            "addr:street": "Nikole Tesle",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["burgers", "cevapi", "kebab", "fries", "salads"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Fast Food Station 0 - Dva asa",
+            "phone": "+385 52 235 324",
+            "opening_hours": "Mo-Sa 09:00-22:30; Su off",
+            "addr:housenumber": "1",
+            "addr:street": "Trg I istarske brigade",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["balkan", "coffee", "beer"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar Nozi 7",
+            "phone": null,
+            "opening_hours": "Mo-Tu 05:00-23:00; We-Su 05:00-22:00",
+            "addr:housenumber": "9",
+            "addr:street": "Trg I istarske brigade",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["balkan", "coffee", "beer"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "French Style Cafe",
+            "phone": "+385 91 5031 369",
+            "opening_hours": "Mo-Sa 06:00-17:00; Su off",
+            "addr:housenumber": null,
+            "addr:street": "Trg I istarske brigade",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "coffee",
+                "gallery",
+                "cocktails",
+                "ice_cream",
+                "desserts",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cvajner",
+            "phone": "+385 52 216 502",
+            "opening_hours": "Mo-Sa 08:00-23:00; Su 10:00-23:00",
+            "addr:housenumber": "2",
+            "addr:street": "Forum",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["balkan", "mediterranean", "coffee", "beer", "wine", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Diana",
+            "phone": "+385 98 915 4270",
+            "opening_hours": "Mo-We 08:00-01:00; Th 08:00-24:00; Fr 08:00-01:00; Sa 08:00-24:00; Su 08:00-23:30",
+            "addr:housenumber": "4",
+            "addr:street": "Forum",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "balkan",
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "grill",
+                "pizza",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Nonno",
+            "phone": "+385 99 651 7748",
+            "opening_hours": "Mo 09:00-20:00; Tu 09:00-23:00; We-Su 09:00-20:00",
+            "addr:housenumber": "10",
+            "addr:street": "Forum",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "croatian",
+                "mediterranean",
+                "pizza",
+                "grill",
+                "seafood",
+                "pasta",
+                "salads",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Orfej",
+            "phone": "+385 52 214 405",
+            "opening_hours": "Mo-Sa 12:00-22:00; Su off",
+            "addr:housenumber": "15",
+            "addr:street": "Porta Stovagnaga",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "pub",
+        "properties": {
+            "tags": ["coffee", "cocktails", "beer", "brunch", "burgers", "music", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "The Shipyard Pub",
+            "phone": "+385 91 181 0630",
+            "opening_hours": "Mo-Th 08:00-02:00; Fr 08:00-03:00; Sa 10:00-03:00; Su 10:00-02:00",
+            "addr:housenumber": "1",
+            "addr:street": "Svetog Teodora",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "breakfast",
+                "brunch",
+                "wine",
+                "desserts",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Riva Restaurant & Lounge Bar",
+            "phone": "+385 97 6125 672",
+            "opening_hours": "Mo-Su 08:00-13:00,18:00-24:00",
+            "addr:housenumber": "4",
+            "addr:street": "Svetog Teodora",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "pizza",
+                "pasta",
+                "seafood",
+                "meat",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Imperium Bistro",
+            "phone": "+385 98 219 530",
+            "opening_hours": "Mo-Su 12:00-22:00",
+            "addr:housenumber": "8",
+            "addr:street": "Forum",
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "breakfast",
+                "brunch",
+                "sandwiches",
+                "salads",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "healthy",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": null,
+            "name": "Fresh sandwiches & salads",
+            "phone": "+385 91 722 7712",
+            "opening_hours": "Mo-Fr 08:00-15:00; Sa-Su off",
+            "addr:housenumber": "5",
+            "addr:street": "Anticova",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "seafood",
+                "croatian",
+                "mediterranean",
+                "local",
+                "meat",
+                "pasta",
+                "vegetarian",
+                "vegan",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Konoba Taj",
+            "phone": "+385 99 420 4900",
+            "opening_hours": "Mo-Tu 14:00-23:00; We off; Th 14:00-23:00; Fr-Sa 14:00-24:00; Su 13:00-22:00",
+            "addr:housenumber": "23",
+            "addr:street": "Škokovica",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "barbecue",
+                "grill",
+                "meat",
+                "burgers",
+                "cevapi",
+                "beer",
+                "vegetarian",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Grill bar & Steak House Campo",
+            "phone": "+385 52 517 327",
+            "opening_hours": "Mo-Su 11:00-22:00",
+            "addr:housenumber": "21",
+            "addr:street": "Fortin",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "beer", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Scala",
+            "phone": "+385 98 898 484",
+            "opening_hours": null,
+            "addr:housenumber": "1",
+            "addr:street": "Ozad Arene",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "vegetarian", "meat"],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Bistro Valkane",
+            "phone": "+385 52 387 589",
+            "opening_hours": "Mo-Su 09:00-23:00",
+            "addr:housenumber": "1",
+            "addr:street": "Lungomare",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "pasta", "meat", "desserts", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant STARI GRAD 02",
+            "phone": "+385 52 386 808",
+            "opening_hours": "Mo-Th 11:00-18:00; Fr-Sa 11:00-22:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Sisplac",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "desserts", "sandwiches", "cocktails"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Leggiero",
+            "phone": "+385 52 634 385",
+            "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-15:00",
+            "addr:housenumber": "101",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "desserts", "sandwiches", "cocktails"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Leggiero",
+            "phone": "+385 91 462 9061",
+            "opening_hours": null,
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "wine",
+                "cocktails",
+                "beer",
+                "breakfast",
+                "brunch",
+                "sandwiches",
+                "desserts",
+                "ice_cream",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Enoteca Istriana",
+            "phone": "+385 99 323 6541",
+            "opening_hours": "Mo-Su 09:00-21:00",
+            "addr:housenumber": "11",
+            "addr:street": "Forum",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "meat", "vegetarian", "wine", "city_center"],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Epulon Food & Wine",
+            "phone": "+385 98 949 9023",
+            "opening_hours": "Mo-Su 12:00-23:00",
+            "addr:housenumber": "4",
+            "addr:street": "Epulonova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "bakery",
+                "breakfast",
+                "coffee",
+                "pizza",
+                "sandwiches",
+                "desserts",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Mlinar",
+            "phone": null,
+            "opening_hours": "Mo-Fr 06:30-20:00; Sa 06:30-15:00; Su 07:00-15:00",
+            "addr:housenumber": "9",
+            "addr:street": "Narodni trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "italian",
+                "seafood",
+                "pasta",
+                "meat",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "La Familia",
+            "phone": "+385 52 213 501",
+            "opening_hours": "Mo-Su 12:00-22:00",
+            "addr:housenumber": "5",
+            "addr:street": "Kandlerova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "seafood", "vegetarian", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Furia Restaurant",
+            "phone": "+385 97 683 9992",
+            "opening_hours": "Mo-Sa 08:00-15:00; Su off",
+            "addr:housenumber": "9",
+            "addr:street": "Narodni trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "brunch",
+                "salads",
+                "pasta",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "healthy",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Street Food Two",
+            "phone": "+385 52 203 236",
+            "opening_hours": "Mo-Fr 10:00-15:00; Sa-Su off",
+            "addr:housenumber": "2A",
+            "addr:street": "Veronska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "pizza", "seafood", "pasta", "vegetarian"],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Restaurant Boschetto",
+            "phone": "+385 91 121 2058",
+            "opening_hours": "Mo 11:30-20:00; Tu-We off; Th 11:30-17:00; Fr-Su 11:30-20:00",
+            "addr:housenumber": null,
+            "addr:street": "Verudela",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "italian",
+                "seafood",
+                "pasta",
+                "meat",
+                "salads",
+                "desserts",
+                "wine",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bistro Alighieri",
+            "phone": "+385 52 381 984",
+            "opening_hours": "Mo-Fr 08:00-22:30; Sa-Su 12:00-22:30",
+            "addr:housenumber": "3",
+            "addr:street": "Danteov trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "sandwiches",
+                "salads",
+                "fries",
+                "vegetarian",
+                "vegan",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": false,
+            "name": "Piantina Fine Fast Food",
+            "phone": "+385 91 578 7970",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa 12:00-23:00; Su off",
+            "addr:housenumber": "1",
+            "addr:street": "Zadarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["balkan", "coffee", "beer", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Nimfej",
+            "phone": "+385 98 441 025",
+            "opening_hours": "Mo-Fr 06:00-24:00; Sa 07:00-24:00; Su 06:00-24:00",
+            "addr:housenumber": "6",
+            "addr:street": "Amfiteatarska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": "ice_cream",
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Brandestini Gelateria",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["balkan", "kebab", "burgers", "fries", "city_center"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Adi",
+            "phone": "+385 52 383 756",
+            "opening_hours": "Mo-Fr 09:00-02:00,; Sa 10:00-02:00; Su 18:00-02:00",
+            "addr:housenumber": "6",
+            "addr:street": "Mletačka",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "grill",
+                "barbecue",
+                "meat",
+                "cevapi",
+                "burgers",
+                "brunch",
+                "desserts"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Batak",
+            "phone": "+385 52 511 511",
+            "opening_hours": "Mo-Fr 11:00-23:00; Sa 09:00.23:00; Su 09:00-22:00",
+            "addr:housenumber": "101",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["international", "meat", "fries", "seafood", "pasta", "grill", "desserts"],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Restoran lesnina XXXL",
+            "phone": "385 52 579 980",
+            "opening_hours": "Mo-Sa 09:00-19:30; Su off",
+            "addr:housenumber": "60",
+            "addr:street": "Šijanska cesta",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "pub",
+        "properties": {
+            "tags": ["coffee", "cocktails", "beer", "nightlife", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Old City Bar",
+            "phone": "+385 52 222 944",
+            "opening_hours": "Mo-Fr 06:30-02:30; Sa 07:00-02:00; Su 08:30-2:30",
+            "addr:housenumber": "1",
+            "addr:street": "Danteov trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["mediterranean", "regional", "istrian", "pasta", "grill", "meat", "seafood"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Konoba Veruda",
+            "phone": "+385 52 721 302",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa 11:00-22:00; Su 11:00-17:00",
+            "addr:housenumber": "27",
+            "addr:street": "Tomasinijeva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "cocktails", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Hum",
+            "phone": "+385 97 774 5221",
+            "opening_hours": "Mo-Fr 07:00-15:00; Sa 07:00-14:00; Su 07:00-13:00",
+            "addr:housenumber": "4",
+            "addr:street": "Fontička",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "barbecue",
+                "grill",
+                "meat",
+                "burgers",
+                "pasta",
+                "beer",
+                "vegetarian",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Fabbrica",
+            "phone": "385 52 894 6249",
+            "opening_hours": "Mo-Su 09:00-24:00",
+            "addr:housenumber": "35",
+            "addr:street": "Kandlerova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["international", "pancakes", "waffles", "vegetarian"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Pulačinka",
+            "phone": "+385 52 825 825",
+            "opening_hours": "Mo-Tu 14:00-22:00; We-Su 10:00-23:00",
+            "addr:housenumber": "5",
+            "addr:street": "Istarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "regional",
+                "mediterranean",
+                "italian",
+                "croatian",
+                "grill",
+                "meat",
+                "pasta",
+                "seafood",
+                "wine",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Konoba Bocun",
+            "phone": "+385 99 505 2278",
+            "opening_hours": "Mo-Fr 16:00-23:00, Sa-Su 12:00-23:00",
+            "addr:housenumber": "24",
+            "addr:street": "Šijanska Cesta",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "grill",
+                "meat",
+                "wine",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Popaj",
+            "phone": "+385 97 731 9175",
+            "opening_hours": null,
+            "addr:housenumber": "4",
+            "addr:street": "Maksimijanova",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "grill",
+                "meat",
+                "pasta",
+                "burgers",
+                "beer",
+                "wine",
+                "cocktails",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Kinema",
+            "phone": "+385 99 164 4949",
+            "opening_hours": "Mo-Th 10:00-23:00, Fr,Sa 10:00-24:00, Su 12:00-23:00",
+            "addr:housenumber": "12",
+            "addr:street": "Flavijevska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "neapolitan_pizza", "italian", "vegetarian", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Piccolo Porto",
+            "phone": "+385 52 851 258",
+            "opening_hours": "Mo-Su 12:00-23:00",
+            "addr:housenumber": "11",
+            "addr:street": "Porta Stovagnaga",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "smoothies",
+                "healthy",
+                "brunch",
+                "breakfast",
+                "international",
+                "vegan",
+                "vegetarian",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Kavana Lattiera",
+            "phone": "+385 91 537 4711",
+            "opening_hours": "Mo-Fr 08:00-16:00; Sa-Su 09:00-15:00",
+            "addr:housenumber": "4",
+            "addr:street": "Trg Kralja Tomislava",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "pasta",
+                "italian",
+                "vegetarian",
+                "vegan",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Amore Pizza & Pasta",
+            "phone": "+385 95 382 6114",
+            "opening_hours": "Mo-Su 12:00-24:00",
+            "addr:housenumber": "7",
+            "addr:street": "Kapitolinski trg",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "pasta", "italian", "meat", "salads", "beer"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria LEMA",
+            "phone": "+385 52 427 428",
+            "opening_hours": "Mo-Su 10:00-23:00",
+            "addr:housenumber": "45",
+            "addr:street": "Veruda",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "ice_cream",
+                "desserts",
+                "cocktails",
+                "city_center",
+                "breakfast",
+                "brunch"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Aperitivo bar Galerija",
+            "phone": "+385 98 435 580",
+            "opening_hours": "Mo-Su 09:00-17:00",
+            "addr:housenumber": "26",
+            "addr:street": "Scalierova",
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": ["kebab", "burgers", "vegetarian", "city_center"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Kebab & Burger Pula",
+            "phone": "+385 91 612 0199",
+            "opening_hours": "Mo-Th 11:00-01:00; Fr-Sa 11:00-03:00; Su 11:00-01:00",
+            "addr:housenumber": "11",
+            "addr:street": "Istarska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["italian", "croatian", "cocktails", "salads", "pizza", "wine", "city_center"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Osteria Food & Wine",
+            "phone": "+385 97 609 1198",
+            "opening_hours": "Mo-Sa 11:00-22:00; Su off",
+            "addr:housenumber": "38",
+            "addr:street": "Istarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "pizza",
+                "pasta",
+                "grill",
+                "meat",
+                "seafood",
+                "vegetarian",
+                "ice_cream",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Zlatna Vrata",
+            "phone": null,
+            "opening_hours": "Mo-Sa 09:00-23:00; Su 11:30-23:00",
+            "addr:housenumber": "44",
+            "addr:street": "Sergijevaca",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["pizza", "city_center", "vegetarian"],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Pizza alla Nonna",
+            "phone": "+385 95 764 5920",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "addr:housenumber": "3",
+            "addr:street": "Istarska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["italian", "pizza", "neapolitan_pizza", "beer", "vegetarian", "gluten_free"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Maximilian",
+            "phone": "+385 52 496 938",
+            "opening_hours": "Mo-Su 11:00-22:00",
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": ["coffee", "cocktails", "desserts", "ice_cream"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Barbados",
+            "phone": "+385 99 349 0555",
+            "opening_hours": "Mo-Sa 07:30-22:00; Su 07:30-15:00",
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "barbecue",
+                "grill",
+                "meat",
+                "burgers",
+                "fries",
+                "cocktails",
+                "beer",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Agrippina Street Food",
+            "phone": "+385 91 725 8544",
+            "opening_hours": "Mo-Su 11:00-22:30",
+            "addr:housenumber": "5",
+            "addr:street": "Sergijevaca",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": ["italian", "mediterranean", "seafood", "grill", "meat", "pizza"],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Katarina",
+            "phone": "+385 91 618 8720",
+            "opening_hours": "Mo 09:00-22:00; Tu 09:00-17:00; We-Su 09:00-22:00",
+            "addr:housenumber": "90",
+            "addr:street": "Vallelunga",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "brunch",
+                "seafood",
+                "wine",
+                "vegetarian",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Backyard Restaurant",
+            "phone": "+385 91 350 3503",
+            "opening_hours": "Mo-Sa 16:00-23:00; Su off",
+            "addr:housenumber": "12",
+            "addr:street": "Emova",
+            "price": "high"
+        }
+    }
+]

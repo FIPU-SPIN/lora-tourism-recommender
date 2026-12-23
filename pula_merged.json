@@ -1,0 +1,4789 @@
+[
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "wine",
+                "vegetarian"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Gina",
+            "phone": "+385 98 254 421",
+            "opening_hours": "Mo-Su 13:00-23:00",
+            "addr:housenumber": "23",
+            "addr:street": "Stoja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "grill",
+                "gluten_free",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Ka\u017eun",
+            "phone": "+385 52 223 184",
+            "opening_hours": "Mo off; Tu-Su 11:00-22:00",
+            "addr:housenumber": "31",
+            "addr:street": "Cesta Prekomorskih Brigada",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "regional",
+                "italian",
+                "mediterranean",
+                "meat",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Amfiteatar",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": "6",
+            "addr:street": "Amfiteatarska",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Scaletta",
+            "phone": "+385 52 541 599",
+            "opening_hours": null,
+            "addr:housenumber": "26",
+            "addr:street": "Flavijevska",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "barbecue",
+                "grill",
+                "burgers",
+                "meat",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Smoked",
+            "phone": "+385 91 510 2567",
+            "opening_hours": "Mo-Su 09:00-23:00",
+            "addr:housenumber": "67",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "ice_cream",
+                "cocktails",
+                "vegan",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Giardino Bar",
+            "phone": "+385 99 403 4680",
+            "opening_hours": "Mo-Fr 07:00-24:00; Sa 07:00-01:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Giardini",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "gluten_free",
+                "italian",
+                "salads",
+                "vegetarian",
+                "desserts"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Asterix",
+            "phone": "+385 52 223 680",
+            "opening_hours": "Mo 10:00-22:00; Tu off; We-Su 10:00-22:00",
+            "addr:housenumber": "11",
+            "addr:street": "Piranesijev prilaz",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "sandwiches",
+                "salads",
+                "seafood",
+                "vegetarian",
+                "desserts",
+                "pancakes"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Sandwich Club",
+            "phone": "+385 52 386 182",
+            "opening_hours": "Mo-Sa 09:00-22:00; Su off",
+            "addr:housenumber": "4",
+            "addr:street": "Sisplac",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "balkan",
+                "grill",
+                "barbecue",
+                "burgers",
+                "meat",
+                "beer"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bistro Odisej",
+            "phone": "+385 52 223 288",
+            "opening_hours": "Mo-Fr 08:00-23:00; Sa-Su 09:00-23:00",
+            "addr:housenumber": "7",
+            "addr:street": "Arsenalska",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "croatian",
+                "local",
+                "seafood",
+                "grill"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bistro Cementara",
+            "phone": "+385 99 835 2503",
+            "opening_hours": "Mo-Sa 09:00-17:00; Su off",
+            "addr:housenumber": "4",
+            "addr:street": "Revelanteova",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "italian",
+                "pasta",
+                "desserts",
+                "grill",
+                "meat"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Diego",
+            "phone": "+385 52 218 812",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa 13:00-22:00; Su 13:00-23:00",
+            "addr:housenumber": "23",
+            "addr:street": "De Franceschijeva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "truffles",
+                "wine",
+                "desserts",
+                "gluten_free",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Boccaporta",
+            "phone": "+385 52 506 266",
+            "opening_hours": "Mo-Sa 11:00-23:00; Su 12:00-22:00",
+            "addr:housenumber": "18",
+            "addr:street": "Dolinka",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "italian",
+                "balkan",
+                "pasta",
+                "salads",
+                "grill",
+                "meat"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Marco Polo",
+            "phone": "+385 52 394 400",
+            "opening_hours": "Mo-Su 08:00-23:00",
+            "addr:housenumber": "43",
+            "addr:street": "Maruli\u0107eva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "pasta",
+                "italian",
+                "seafood",
+                "desserts"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Tivoli",
+            "phone": "+385 52 508 000",
+            "opening_hours": "Mo off; Tu-Th 14:00-23:00; Fr-Su 10:00-23:00",
+            "addr:housenumber": "1",
+            "addr:street": "Veli vrh",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "seafood",
+                "pasta",
+                "meat",
+                "istrian",
+                "mediterranean"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant Oaza",
+            "phone": "+385 99 455 7000",
+            "opening_hours": "Mo-Sa 10:00-16:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Paduljski put",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "italian",
+                "pasta",
+                "desserts",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Samantha",
+            "phone": "+385 52 520 100",
+            "opening_hours": "Mo-Fr 09:00-22:00; Sa-Su 13:00-22:00",
+            "addr:housenumber": "11",
+            "addr:street": "Labinska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Bufet Otok Veruda",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Fratarski otok",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "cocktails",
+                "coffee",
+                "desserts",
+                "wine"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Yacht Restaurant & Lounge Bar",
+            "phone": "+385 91 633 3359",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "addr:housenumber": "17",
+            "addr:street": "Verudela",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Bar Cuba Libre",
+            "phone": null,
+            "opening_hours": "Mo-Su 07:00-24:00",
+            "addr:housenumber": "20",
+            "addr:street": "Cesta Prekomorskih Brigada",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "pasta",
+                "seafood",
+                "desserts",
+                "italian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Pomodoro",
+            "phone": "+385 52 218 093",
+            "opening_hours": "Mo-Sa 10:00-23:00; Su 12:00-23:00",
+            "addr:housenumber": "4",
+            "addr:street": "Ulica Sergijevaca",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "croatian",
+                "pizza",
+                "grill",
+                "seafood",
+                "pancakes",
+                "gluten_free",
+                "vegetarian",
+                "desserts"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Jupiter",
+            "phone": "+385 52 214 333",
+            "opening_hours": "Mo-Sa 12:00-23:00; Su 13:00-23:00",
+            "addr:housenumber": "42",
+            "addr:street": "Castropola",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": "regional;pizza",
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Istrijanka",
+            "phone": null,
+            "opening_hours": "Mo-Su 09:00-21:00",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "fries",
+                "desserts",
+                "coffee",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "McDonald's",
+            "phone": "+385 52 496 476",
+            "opening_hours": "Mo-Su 07:00-24:00",
+            "addr:housenumber": "101",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Kavarna Brioni",
+            "phone": null,
+            "opening_hours": "7:00-24:00",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Bistro Pla\u017ea",
+            "phone": null,
+            "opening_hours": "Mo-Su 10:00-18:30",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restoran Neptun",
+            "phone": null,
+            "opening_hours": "07:00-10:00, 12:00-19:00, 19:00-21:30",
+            "addr:housenumber": null,
+            "addr:street": "Brijuni",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Restoran Carmen",
+            "phone": "+385 52 556 272",
+            "opening_hours": "18:00-24:00",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Mediteran",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "wine",
+                "cocktails",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Sirena",
+            "phone": null,
+            "opening_hours": "Mo-Fr 08:00-24:00; Sa-Su 09:00-24:00",
+            "addr:housenumber": "12",
+            "addr:street": "Forum",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "wine",
+                "cocktails",
+                "hotel_restaurant"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Vela Nera",
+            "phone": "+385 52 300 620",
+            "opening_hours": null,
+            "addr:housenumber": "3b",
+            "addr:street": "Franje Mo\u0161nja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pizza",
+                "pasta",
+                "grill",
+                "meat",
+                "cocktails",
+                "coffee"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "E&D lounge",
+            "phone": "+385 52 213404",
+            "opening_hours": "Mo-Su 09:00-24:00",
+            "addr:housenumber": "22",
+            "addr:street": "Verudela",
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": null,
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "La Barca",
+            "phone": "+385981788365",
+            "opening_hours": "Mo-Su 10:00-24:00",
+            "addr:housenumber": "8a",
+            "addr:street": "Verudela",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "grill",
+                "seafood",
+                "meat"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Galeb",
+            "phone": "+385 52 386 361",
+            "opening_hours": "Mo off; Tu-Su 10:00-21:00",
+            "addr:housenumber": "37",
+            "addr:street": "Osje\u010dka",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "italian",
+                "pasta",
+                "meat",
+                "seafood",
+                "cocktails",
+                "wine",
+                "desserts",
+                "gluten_free",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Corso",
+            "phone": "+385 95 735 5452",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "addr:housenumber": "1",
+            "addr:street": "Giardini",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "beer",
+                "music",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Rock Caffe",
+            "phone": "+385 52 210 975",
+            "opening_hours": "Mo-Th 08:00-12:00; Fr 08:00-02:00; Sa 10:00-24:00, Su 10:00-23:00",
+            "addr:housenumber": "8",
+            "addr:street": "Scalierova",
+            "price": "low"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "sandwiches",
+                "fries",
+                "salads",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Tanja 3",
+            "phone": "+385 52 210 333",
+            "opening_hours": "Mo-Sa 09:00-24:00; Su 10:00-24:00",
+            "addr:housenumber": "5",
+            "addr:street": "Dubrova\u010dke bratov\u0161tine",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "sandwiches",
+                "salads",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Green",
+            "phone": "+385 52 356 444",
+            "opening_hours": "Mo-Fr 10:00-22:00; Su 14:00-22:00",
+            "addr:housenumber": "4",
+            "addr:street": "Scalierova",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "mediterranean",
+                "seafood",
+                "wine",
+                "desserts"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Ribarska Koliba",
+            "phone": "+385 99 499 1306",
+            "opening_hours": "Mo off; Tu-Th 13:00-20:00; Fr-Sa 13:00-21:00; Su 13:00-20:00",
+            "addr:housenumber": "3",
+            "addr:street": "Verudela",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "hotel_restaurant",
+                "mediterranean",
+                "seafood",
+                "vegetarian",
+                "wine"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Milan",
+            "phone": "+385 52 300 200",
+            "opening_hours": null,
+            "addr:housenumber": "4",
+            "addr:street": "Stoja",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "smoothies",
+                "desserts",
+                "gluten_free",
+                "vegan"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Cafe Frei",
+            "phone": null,
+            "opening_hours": "Mo-Sa 07:00-21:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Jurja \u017dakna",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar Cedar",
+            "phone": "+385 34 872 624",
+            "opening_hours": "Mo-Su 08:00-24:00",
+            "addr:housenumber": "40",
+            "addr:street": "Kandlerova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "grill",
+                "steak",
+                "wine",
+                "seafood",
+                "vegetarian",
+                "music",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Gaucho",
+            "phone": "+385 52 418 145",
+            "opening_hours": "Mo off; Tu-Su 13:00-22:00",
+            "addr:housenumber": "10",
+            "addr:street": "Porta Stovagnaga",
+            "price": "high"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "seafood",
+                "burgers",
+                "grill",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "69 Food",
+            "phone": "+385 97 610 5322",
+            "opening_hours": "Mo 12:00-21:00; Tu off; We-Su 12:00-21:00",
+            "addr:housenumber": "18",
+            "addr:street": "Sergijevaca",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "steak",
+                "pasta",
+                "wine",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Veritas Food & Wine",
+            "phone": "+385 97 656 3627",
+            "opening_hours": "Mo-Su 10:00-23:00",
+            "addr:housenumber": "14",
+            "addr:street": "Maksimijanova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": "bakery",
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Forum",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Flaciusova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "italian",
+                "seafood",
+                "pasta",
+                "pizza",
+                "grill",
+                "burgers",
+                "meat",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": false,
+            "name": "Old City",
+            "phone": "+385 52 222 944",
+            "opening_hours": "Mo-Fr 06:30-02:30; Sa 07:00-02:00; Su 08:30-2:30",
+            "addr:housenumber": "1",
+            "addr:street": "Danteov trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "grill",
+                "seafood",
+                "pasta"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant & Bar Gardelin",
+            "phone": "+385 52 534 618",
+            "opening_hours": "Mo 09:00-21:30; Tu-We 10:00-21:30; Th-Sa 10:00-21:00; Su off ",
+            "addr:housenumber": "2",
+            "addr:street": "Paduljski put",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "seafood",
+                "pasta",
+                "vegetarian",
+                "vegan",
+                "wine",
+                "desserts",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Padela",
+            "phone": "+385 91 6085 632",
+            "opening_hours": "Mo-Su 09:00-22:00",
+            "addr:housenumber": "2",
+            "addr:street": "Riva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "pub",
+                "beer",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bounty",
+            "phone": "+385 52 218 088",
+            "opening_hours": "Mo-Su 07:00-23:00",
+            "addr:housenumber": "8",
+            "addr:street": "Veronska",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "cocktails",
+                "beer",
+                "music"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cinderela",
+            "phone": "+385 52 540 777",
+            "opening_hours": "Mo-Sa 07:00-24:00; Su off",
+            "addr:housenumber": "23A",
+            "addr:street": "Pazinska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "desserts",
+                "ice_cream",
+                "sandwiches",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Milan 1967",
+            "phone": "+385 52 383 296",
+            "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su off",
+            "addr:housenumber": null,
+            "addr:street": "Trg 1. Svibnja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "meat",
+                "wine",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Kantina",
+            "phone": "+385 52 214 054",
+            "opening_hours": "Mo-Sa 07:00-23:00",
+            "addr:housenumber": "16",
+            "addr:street": "Flanati\u010dka",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "chinese",
+                "asian",
+                "meat",
+                "seafood",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Peking",
+            "phone": "+385 52 392 256",
+            "opening_hours": "Mo-Su 12:00-23:00",
+            "addr:housenumber": "21",
+            "addr:street": "Monte Paradiso",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "fish",
+                "pasta",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "MORE fish-food",
+            "phone": "+385 52 211 549",
+            "opening_hours": "Mo-Sa 11:00-17:00; Su off",
+            "addr:housenumber": "47",
+            "addr:street": "Rizzijeva",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "croatian",
+                "pizza",
+                "grill",
+                "seafood",
+                "pasta",
+                "meat",
+                "desserts",
+                "wine"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Da Bruno",
+            "phone": "+385 95 529 0619",
+            "opening_hours": "Mo-Su 11:00-23:30",
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "grill",
+                "pizza",
+                "pasta",
+                "burgers",
+                "salads",
+                "desserts"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Bistro Oliva",
+            "phone": "+385 52 590 781",
+            "opening_hours": "Mo-Su 10:00-20:00",
+            "addr:housenumber": null,
+            "addr:street": "Verudela",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "ice_cream",
+                "beer",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar San Antonio",
+            "phone": "+385 98 924 4222",
+            "opening_hours": "Mo-Su 07:00-23:00",
+            "addr:housenumber": "24",
+            "addr:street": "Scalierova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "grill",
+                "meat",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Dva ferala",
+            "phone": "+385 52 223 365",
+            "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 09:00-24:00",
+            "addr:housenumber": "32",
+            "addr:street": "Kandlerova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "vegetarian",
+                "self_service",
+                "daily_menu"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Biberon Fine Food",
+            "phone": "+385 99 731 0226",
+            "opening_hours": "Mo-Sa 09:30-18:00; Su off",
+            "addr:housenumber": "1",
+            "addr:street": "\u0160ijanska cesta",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "salads",
+                "wok",
+                "desserts",
+                "vegetarian",
+                "vegan",
+                "gluten_free"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Mini Mini Street Food",
+            "phone": "+385 99 445 6190",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa-Su off",
+            "addr:housenumber": "12",
+            "addr:street": "Mleta\u010dka",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "croatian",
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "grill",
+                "meat",
+                "wine",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant Karlo",
+            "phone": "+385 98 187 5890",
+            "opening_hours": "Mo-Su 10:00-23:00",
+            "addr:housenumber": "28",
+            "addr:street": "Stoja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "brunch",
+                "breakfast",
+                "burgers",
+                "desserts",
+                "cocktails"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cabahia",
+            "phone": "+385 91 640 6330",
+            "opening_hours": "Mo-Sa 07:30-24:00; Su 09:00-23:00",
+            "addr:housenumber": "4",
+            "addr:street": "\u0160irolina",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "pub",
+        "properties": {
+            "tags": [
+                "coffee",
+                "cocktails",
+                "beer",
+                "burgers",
+                "fries",
+                "seafood"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Big Mama Beachbar",
+            "phone": "+385 95 581 0900",
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Valovine",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "ice_cream",
+                "cocktails",
+                "sandwiches",
+                "desserts",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Kukuriku",
+            "phone": "+385 52 210 498",
+            "opening_hours": "Mo-Th 07:00-23:00; Fr-Sa 07:00-24:00; Su 07:30-23:00",
+            "addr:housenumber": "7",
+            "addr:street": "Istarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "istrian",
+                "croatian",
+                "seafood",
+                "meat"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Vodnjanka - Trattoria",
+            "phone": "+385 98 175 7343",
+            "opening_hours": "Mo off; Tu-Sa 13:00-22-00; Su off",
+            "addr:housenumber": "4",
+            "addr:street": "Dinka Vitezi\u0107a",
+            "price": "high"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "sandwiches",
+                "fries",
+                "ice_cream",
+                "coffee"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": false,
+            "name": "Stoja Fast Food",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": "Stoja",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "vegetarian",
+                "pasta",
+                "grill"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Admiral",
+            "phone": "+385 97 744 7461",
+            "opening_hours": null,
+            "addr:housenumber": "2",
+            "addr:street": "Jelu\u0161i\u0107ev prilaz",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "vegetarian",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Farabuto",
+            "phone": "+385 52 386 074",
+            "opening_hours": "Mo-Th 12:00-22:00; Fri-Sa 12:00-23:00; Su off",
+            "addr:housenumber": "15",
+            "addr:street": "Sisplac",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "cocktails",
+                "beer",
+                "wine",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar Uliks",
+            "phone": "+385 52 219 158",
+            "opening_hours": "Mo-Su 07:00-02:00",
+            "addr:housenumber": "1",
+            "addr:street": "Trg Portarata",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "desserts",
+                "pancakes",
+                "cakes",
+                "sandwiches"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cookie",
+            "phone": null,
+            "opening_hours": "Mo-Su 09:00-22:00",
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "balkan",
+                "coffee",
+                "beer",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Caffe Bar AS",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": "39",
+            "addr:street": "Nikole Tesle",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "balkan",
+                "grill",
+                "barbecue",
+                "meat",
+                "cevapi"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Kod Kadre",
+            "phone": "+385 91 637 0470",
+            "opening_hours": "Mo-Sa 10:00-22:00; Su off",
+            "addr:housenumber": "50A",
+            "addr:street": "Nikole Tesle",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "cevapi",
+                "kebab",
+                "fries",
+                "salads"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Fast Food Station 0 - Dva asa",
+            "phone": "+385 52 235 324",
+            "opening_hours": "Mo-Sa 09:00-22:30; Su off",
+            "addr:housenumber": "1",
+            "addr:street": "Trg I istarske brigade",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "balkan",
+                "coffee",
+                "beer"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Caffe Bar Nozi 7",
+            "phone": null,
+            "opening_hours": "Mo-Tu 05:00-23:00; We-Su 05:00-22:00",
+            "addr:housenumber": "9",
+            "addr:street": "Trg I istarske brigade",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "balkan",
+                "coffee",
+                "beer"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "French Style Cafe",
+            "phone": "+385 91 5031 369",
+            "opening_hours": "Mo-Sa 06:00-17:00; Su off",
+            "addr:housenumber": null,
+            "addr:street": "Trg I istarske brigade",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "coffee",
+                "gallery",
+                "cocktails",
+                "ice_cream",
+                "desserts",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Cvajner",
+            "phone": "+385 52 216 502",
+            "opening_hours": "Mo-Sa 08:00-23:00; Su 10:00-23:00",
+            "addr:housenumber": "2",
+            "addr:street": "Forum",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "balkan",
+                "mediterranean",
+                "coffee",
+                "beer",
+                "wine",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Diana",
+            "phone": "+385 98 915 4270",
+            "opening_hours": "Mo-We 08:00-01:00; Th 08:00-24:00; Fr 08:00-01:00; Sa 08:00-24:00; Su 08:00-23:30",
+            "addr:housenumber": "4",
+            "addr:street": "Forum",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "balkan",
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "grill",
+                "pizza",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Nonno",
+            "phone": "+385 99 651 7748",
+            "opening_hours": "Mo 09:00-20:00; Tu 09:00-23:00; We-Su 09:00-20:00",
+            "addr:housenumber": "10",
+            "addr:street": "Forum",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "croatian",
+                "mediterranean",
+                "pizza",
+                "grill",
+                "seafood",
+                "pasta",
+                "salads",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Orfej",
+            "phone": "+385 52 214 405",
+            "opening_hours": "Mo-Sa 12:00-22:00; Su off",
+            "addr:housenumber": "15",
+            "addr:street": "Porta Stovagnaga",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "pub",
+        "properties": {
+            "tags": [
+                "coffee",
+                "cocktails",
+                "beer",
+                "brunch",
+                "burgers",
+                "music",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "The Shipyard Pub",
+            "phone": "+385 91 181 0630",
+            "opening_hours": "Mo-Th 08:00-02:00; Fr 08:00-03:00; Sa 10:00-03:00; Su 10:00-02:00",
+            "addr:housenumber": "1",
+            "addr:street": "Svetog Teodora",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "breakfast",
+                "brunch",
+                "wine",
+                "desserts",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Riva Restaurant & Lounge Bar",
+            "phone": "+385 97 6125 672",
+            "opening_hours": "Mo-Su 08:00-13:00,18:00-24:00",
+            "addr:housenumber": "4",
+            "addr:street": "Svetog Teodora",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "pizza",
+                "pasta",
+                "seafood",
+                "meat",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Imperium Bistro",
+            "phone": "+385 98 219 530",
+            "opening_hours": "Mo-Su 12:00-22:00",
+            "addr:housenumber": "8",
+            "addr:street": "Forum",
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "breakfast",
+                "brunch",
+                "sandwiches",
+                "salads",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "healthy",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": null,
+            "name": "Fresh sandwiches & salads",
+            "phone": "+385 91 722 7712",
+            "opening_hours": "Mo-Fr 08:00-15:00; Sa-Su off",
+            "addr:housenumber": "5",
+            "addr:street": "Anticova",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "seafood",
+                "croatian",
+                "mediterranean",
+                "local",
+                "meat",
+                "pasta",
+                "vegetarian",
+                "vegan",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Konoba Taj",
+            "phone": "+385 99 420 4900",
+            "opening_hours": "Mo-Tu 14:00-23:00; We off; Th 14:00-23:00; Fr-Sa 14:00-24:00; Su 13:00-22:00",
+            "addr:housenumber": "23",
+            "addr:street": "\u0160kokovica",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "barbecue",
+                "grill",
+                "meat",
+                "burgers",
+                "cevapi",
+                "beer",
+                "vegetarian",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Grill bar & Steak House Campo",
+            "phone": "+385 52 517 327",
+            "opening_hours": "Mo-Su 11:00-22:00",
+            "addr:housenumber": "21",
+            "addr:street": "Fortin",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "beer",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Scala",
+            "phone": "+385 98 898 484",
+            "opening_hours": null,
+            "addr:housenumber": "1",
+            "addr:street": "Ozad Arene",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "vegetarian",
+                "meat"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Bistro Valkane",
+            "phone": "+385 52 387 589",
+            "opening_hours": "Mo-Su 09:00-23:00",
+            "addr:housenumber": "1",
+            "addr:street": "Lungomare",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "pasta",
+                "meat",
+                "desserts",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Restaurant STARI GRAD 02",
+            "phone": "+385 52 386 808",
+            "opening_hours": "Mo-Th 11:00-18:00; Fr-Sa 11:00-22:00; Su off",
+            "addr:housenumber": "3",
+            "addr:street": "Sisplac",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "desserts",
+                "sandwiches",
+                "cocktails"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Leggiero",
+            "phone": "+385 52 634 385",
+            "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-15:00",
+            "addr:housenumber": "101",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "desserts",
+                "sandwiches",
+                "cocktails"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Leggiero",
+            "phone": "+385 91 462 9061",
+            "opening_hours": null,
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "wine",
+                "cocktails",
+                "beer",
+                "breakfast",
+                "brunch",
+                "sandwiches",
+                "desserts",
+                "ice_cream",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Enoteca Istriana",
+            "phone": "+385 99 323 6541",
+            "opening_hours": "Mo-Su 09:00-21:00",
+            "addr:housenumber": "11",
+            "addr:street": "Forum",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "meat",
+                "vegetarian",
+                "wine",
+                "city_center"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Epulon Food & Wine",
+            "phone": "+385 98 949 9023",
+            "opening_hours": "Mo-Su 12:00-23:00",
+            "addr:housenumber": "4",
+            "addr:street": "Epulonova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "bakery",
+                "breakfast",
+                "coffee",
+                "pizza",
+                "sandwiches",
+                "desserts",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Mlinar",
+            "phone": null,
+            "opening_hours": "Mo-Fr 06:30-20:00; Sa 06:30-15:00; Su 07:00-15:00",
+            "addr:housenumber": "9",
+            "addr:street": "Narodni trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "italian",
+                "seafood",
+                "pasta",
+                "meat",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "La Familia",
+            "phone": "+385 52 213 501",
+            "opening_hours": "Mo-Su 12:00-22:00",
+            "addr:housenumber": "5",
+            "addr:street": "Kandlerova",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Furia Restaurant",
+            "phone": "+385 97 683 9992",
+            "opening_hours": "Mo-Sa 08:00-15:00; Su off",
+            "addr:housenumber": "9",
+            "addr:street": "Narodni trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "brunch",
+                "salads",
+                "pasta",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "healthy",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Street Food Two",
+            "phone": "+385 52 203 236",
+            "opening_hours": "Mo-Fr 10:00-15:00; Sa-Su off",
+            "addr:housenumber": "2A",
+            "addr:street": "Veronska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "pizza",
+                "seafood",
+                "pasta",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Restaurant Boschetto",
+            "phone": "+385 91 121 2058",
+            "opening_hours": "Mo 11:30-20:00; Tu-We off; Th 11:30-17:00; Fr-Su 11:30-20:00",
+            "addr:housenumber": null,
+            "addr:street": "Verudela",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "italian",
+                "seafood",
+                "pasta",
+                "meat",
+                "salads",
+                "desserts",
+                "wine",
+                "vegetarian",
+                "vegan",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Bistro Alighieri",
+            "phone": "+385 52 381 984",
+            "opening_hours": "Mo-Fr 08:00-22:30; Sa-Su 12:00-22:30",
+            "addr:housenumber": "3",
+            "addr:street": "Danteov trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "burgers",
+                "sandwiches",
+                "salads",
+                "fries",
+                "vegetarian",
+                "vegan",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": false,
+            "name": "Piantina Fine Fast Food",
+            "phone": "+385 91 578 7970",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa 12:00-23:00; Su off",
+            "addr:housenumber": "1",
+            "addr:street": "Zadarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "balkan",
+                "coffee",
+                "beer",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Nimfej",
+            "phone": "+385 98 441 025",
+            "opening_hours": "Mo-Fr 06:00-24:00; Sa 07:00-24:00; Su 06:00-24:00",
+            "addr:housenumber": "6",
+            "addr:street": "Amfiteatarska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": "ice_cream",
+            "outdoor_seating": null,
+            "indoor_seating": null,
+            "name": "Brandestini Gelateria",
+            "phone": null,
+            "opening_hours": null,
+            "addr:housenumber": null,
+            "addr:street": null,
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "balkan",
+                "kebab",
+                "burgers",
+                "fries",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Adi",
+            "phone": "+385 52 383 756",
+            "opening_hours": "Mo-Fr 09:00-02:00,; Sa 10:00-02:00; Su 18:00-02:00",
+            "addr:housenumber": "6",
+            "addr:street": "Mleta\u010dka",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "grill",
+                "barbecue",
+                "meat",
+                "cevapi",
+                "burgers",
+                "brunch",
+                "desserts"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Batak",
+            "phone": "+385 52 511 511",
+            "opening_hours": "Mo-Fr 11:00-23:00; Sa 09:00.23:00; Su 09:00-22:00",
+            "addr:housenumber": "101",
+            "addr:street": "Ulica Rimske Centurijacije",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "meat",
+                "fries",
+                "seafood",
+                "pasta",
+                "grill",
+                "desserts"
+            ],
+            "outdoor_seating": null,
+            "indoor_seating": true,
+            "name": "Restoran lesnina XXXL",
+            "phone": "385 52 579 980",
+            "opening_hours": "Mo-Sa 09:00-19:30; Su off",
+            "addr:housenumber": "60",
+            "addr:street": "\u0160ijanska cesta",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "pub",
+        "properties": {
+            "tags": [
+                "coffee",
+                "cocktails",
+                "beer",
+                "nightlife",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Old City Bar",
+            "phone": "+385 52 222 944",
+            "opening_hours": "Mo-Fr 06:30-02:30; Sa 07:00-02:00; Su 08:30-2:30",
+            "addr:housenumber": "1",
+            "addr:street": "Danteov trg",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "regional",
+                "istrian",
+                "pasta",
+                "grill",
+                "meat",
+                "seafood"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Konoba Veruda",
+            "phone": "+385 52 721 302",
+            "opening_hours": "Mo-Fr 10:00-22:00; Sa 11:00-22:00; Su 11:00-17:00",
+            "addr:housenumber": "27",
+            "addr:street": "Tomasinijeva",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "cocktails",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Hum",
+            "phone": "+385 97 774 5221",
+            "opening_hours": "Mo-Fr 07:00-15:00; Sa 07:00-14:00; Su 07:00-13:00",
+            "addr:housenumber": "4",
+            "addr:street": "Fonti\u010dka",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "barbecue",
+                "grill",
+                "meat",
+                "burgers",
+                "pasta",
+                "beer",
+                "vegetarian",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Fabbrica",
+            "phone": "385 52 894 6249",
+            "opening_hours": "Mo-Su 09:00-24:00",
+            "addr:housenumber": "35",
+            "addr:street": "Kandlerova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "international",
+                "pancakes",
+                "waffles",
+                "vegetarian"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Pula\u010dinka",
+            "phone": "+385 52 825 825",
+            "opening_hours": "Mo-Tu 14:00-22:00; We-Su 10:00-23:00",
+            "addr:housenumber": "5",
+            "addr:street": "Istarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "regional",
+                "mediterranean",
+                "italian",
+                "croatian",
+                "grill",
+                "meat",
+                "pasta",
+                "seafood",
+                "wine",
+                "vegetarian"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Konoba Bocun",
+            "phone": "+385 99 505 2278",
+            "opening_hours": "Mo-Fr 16:00-23:00, Sa-Su 12:00-23:00",
+            "addr:housenumber": "24",
+            "addr:street": "\u0160ijanska Cesta",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "seafood",
+                "grill",
+                "meat",
+                "wine",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Popaj",
+            "phone": "+385 97 731 9175",
+            "opening_hours": null,
+            "addr:housenumber": "4",
+            "addr:street": "Maksimijanova",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "grill",
+                "meat",
+                "pasta",
+                "burgers",
+                "beer",
+                "wine",
+                "cocktails",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Kinema",
+            "phone": "+385 99 164 4949",
+            "opening_hours": "Mo-Th 10:00-23:00, Fr,Sa 10:00-24:00, Su 12:00-23:00",
+            "addr:housenumber": "12",
+            "addr:street": "Flavijevska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "italian",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria Piccolo Porto",
+            "phone": "+385 52 851 258",
+            "opening_hours": "Mo-Su 12:00-23:00",
+            "addr:housenumber": "11",
+            "addr:street": "Porta Stovagnaga",
+            "price": null
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "smoothies",
+                "healthy",
+                "brunch",
+                "breakfast",
+                "international",
+                "vegan",
+                "vegetarian",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Kavana Lattiera",
+            "phone": "+385 91 537 4711",
+            "opening_hours": "Mo-Fr 08:00-16:00; Sa-Su 09:00-15:00",
+            "addr:housenumber": "4",
+            "addr:street": "Trg Kralja Tomislava",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "neapolitan_pizza",
+                "pasta",
+                "italian",
+                "vegetarian",
+                "vegan",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Amore Pizza & Pasta",
+            "phone": "+385 95 382 6114",
+            "opening_hours": "Mo-Su 12:00-24:00",
+            "addr:housenumber": "7",
+            "addr:street": "Kapitolinski trg",
+            "price": null
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "pasta",
+                "italian",
+                "meat",
+                "salads",
+                "beer"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Pizzeria LEMA",
+            "phone": "+385 52 427 428",
+            "opening_hours": "Mo-Su 10:00-23:00",
+            "addr:housenumber": "45",
+            "addr:street": "Veruda",
+            "price": "low"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "ice_cream",
+                "desserts",
+                "cocktails",
+                "city_center",
+                "breakfast",
+                "brunch"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Aperitivo bar Galerija",
+            "phone": "+385 98 435 580",
+            "opening_hours": "Mo-Su 09:00-17:00",
+            "addr:housenumber": "26",
+            "addr:street": "Scalierova",
+            "price": null
+        }
+    },
+    {
+        "type": "fast_food",
+        "properties": {
+            "tags": [
+                "kebab",
+                "burgers",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Kebab & Burger Pula",
+            "phone": "+385 91 612 0199",
+            "opening_hours": "Mo-Th 11:00-01:00; Fr-Sa 11:00-03:00; Su 11:00-01:00",
+            "addr:housenumber": "11",
+            "addr:street": "Istarska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "croatian",
+                "cocktails",
+                "salads",
+                "pizza",
+                "wine",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Osteria Food & Wine",
+            "phone": "+385 97 609 1198",
+            "opening_hours": "Mo-Sa 11:00-22:00; Su off",
+            "addr:housenumber": "38",
+            "addr:street": "Istarska",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "pizza",
+                "pasta",
+                "grill",
+                "meat",
+                "seafood",
+                "vegetarian",
+                "ice_cream",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Zlatna Vrata",
+            "phone": null,
+            "opening_hours": "Mo-Sa 09:00-23:00; Su 11:30-23:00",
+            "addr:housenumber": "44",
+            "addr:street": "Sergijevaca",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "pizza",
+                "city_center",
+                "vegetarian"
+            ],
+            "outdoor_seating": false,
+            "indoor_seating": true,
+            "name": "Pizza alla Nonna",
+            "phone": "+385 95 764 5920",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "addr:housenumber": "3",
+            "addr:street": "Istarska",
+            "price": "low"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "pizza",
+                "neapolitan_pizza",
+                "beer",
+                "vegetarian",
+                "gluten_free"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Maximilian",
+            "phone": "+385 52 496 938",
+            "opening_hours": "Mo-Su 11:00-22:00",
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "cafe",
+        "properties": {
+            "tags": [
+                "coffee",
+                "cocktails",
+                "desserts",
+                "ice_cream"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Barbados",
+            "phone": "+385 99 349 0555",
+            "opening_hours": "Mo-Sa 07:30-22:00; Su 07:30-15:00",
+            "addr:housenumber": "14A",
+            "addr:street": "Stoja",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "international",
+                "barbecue",
+                "grill",
+                "meat",
+                "burgers",
+                "fries",
+                "cocktails",
+                "beer",
+                "vegetarian",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": null,
+            "name": "Agrippina Street Food",
+            "phone": "+385 91 725 8544",
+            "opening_hours": "Mo-Su 11:00-22:30",
+            "addr:housenumber": "5",
+            "addr:street": "Sergijevaca",
+            "price": "medium"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "italian",
+                "mediterranean",
+                "seafood",
+                "grill",
+                "meat",
+                "pizza"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Katarina",
+            "phone": "+385 91 618 8720",
+            "opening_hours": "Mo 09:00-22:00; Tu 09:00-17:00; We-Su 09:00-22:00",
+            "addr:housenumber": "90",
+            "addr:street": "Vallelunga",
+            "price": "high"
+        }
+    },
+    {
+        "type": "restaurant",
+        "properties": {
+            "tags": [
+                "mediterranean",
+                "brunch",
+                "seafood",
+                "wine",
+                "vegetarian",
+                "gluten_free",
+                "city_center"
+            ],
+            "outdoor_seating": true,
+            "indoor_seating": true,
+            "name": "Backyard Restaurant",
+            "phone": "+385 91 350 3503",
+            "opening_hours": "Mo-Sa 16:00-23:00; Su off",
+            "addr:housenumber": "12",
+            "addr:street": "Emova",
+            "price": "high"
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Mleta\u010dka utvrda",
+            "tags": [
+                "fortress",
+                "historic",
+                "panoramic_view",
+                "city_center",
+                "events",
+                "concerts"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Valmarin",
+            "tags": [
+                "fortress",
+                "hilltop",
+                "historic",
+                "closed_area",
+                "panoramic_view"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Bourguignon",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "events",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Utvrda Marie Louise",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "panoramic_view",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Punta Christo",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "underground",
+                "events",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Monte Munide",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "camp_site",
+        "properties": {
+            "name": "Camp Brioni",
+            "tags": [
+                "camp",
+                "seaside",
+                "beach",
+                "family_friendly",
+                "sports"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Bizantinski kastrum",
+            "tags": [
+                "archeological_site",
+                "national_park",
+                "historic",
+                "ruins",
+                "roman",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "zoo",
+        "properties": {
+            "name": "Safari park",
+            "tags": [
+                "safari_park",
+                "zoo",
+                "national_park",
+                "family_friendly",
+                "animals",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Valerijin park",
+            "tags": [
+                "park",
+                "historic",
+                "city_center",
+                "pet_friendly",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Arena Pula",
+            "tags": [
+                "amphitheatre",
+                "historic",
+                "roman",
+                "city_center",
+                "landmark",
+                "events",
+                "concerts"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort San Giorgio",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Augustov Hram",
+            "tags": [
+                "temple",
+                "roman",
+                "historic",
+                "landmark",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Muzej / galerija - Crkva Srca Isusova i Marijina (Sveta Srca)",
+            "tags": [
+                "gallery",
+                "museum",
+                "historic",
+                "city_center",
+                "events"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park grada Graza",
+            "tags": [
+                "park",
+                "city_center",
+                "family_friendly",
+                "pet_friendly",
+                "historic",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Verudella",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "aquarium",
+                "military_history",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Greenhill",
+            "tags": [
+                "apartment",
+                "city_center",
+                "family_friendly",
+                "free_parking",
+                "garden"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Arheolo\u0161ki muzej Istre",
+            "tags": [
+                "museum",
+                "archeology",
+                "historic",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Amfiteatar",
+            "tags": [
+                "hotel",
+                "city_center",
+                "restaurant",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Franje Josipa I.",
+            "tags": [
+                "park",
+                "historic",
+                "family_friendly",
+                "city_center",
+                "playground",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Monte Zaro",
+            "tags": [
+                "park",
+                "historic",
+                "hilltop",
+                "observatory",
+                "city_center",
+                "family_friendly",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Titov park",
+            "tags": [
+                "park",
+                "city_center",
+                "memorial",
+                "events",
+                "historic",
+                "family_friendly",
+                "playground",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park kralja Petra Kre\u0161imira IV",
+            "tags": [
+                "park",
+                "historic",
+                "roman",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Utvrda Monvidal",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Scaletta",
+            "tags": [
+                "hotel",
+                "city_center",
+                "free_parking",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Mladenaca",
+            "tags": [
+                "park",
+                "city_center",
+                "family_friendly",
+                "memorial",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Hostel Joyce",
+            "tags": [
+                "hostel",
+                "city_center",
+                "near_attractions",
+                "historic"
+            ]
+        }
+    },
+    {
+        "type": "gallery",
+        "properties": {
+            "name": "Galerija C8",
+            "tags": [
+                "gallery",
+                "museum",
+                "archeology",
+                "city_center",
+                "wheelchair_accessible"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Casoni Vecchi",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Pula",
+            "tags": [
+                "hotel",
+                "near_beach",
+                "family_friendly",
+                "free_parking",
+                "pet_friendly"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Mornari\u010dki Park",
+            "tags": [
+                "park",
+                "historic",
+                "family_friendly",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "MONTE ZARO",
+            "tags": [
+                "hostel",
+                "city_center",
+                "free_parking",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Villa Carla",
+            "tags": [
+                "apartment",
+                "hotel",
+                "near_beach",
+                "pool",
+                "pet_friendly",
+                "free_parking",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Hostel Art & Joy",
+            "tags": [
+                "hostel",
+                "free_parking",
+                "garden",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Huguesov park",
+            "tags": [
+                "park",
+                "city_center",
+                "memorial",
+                "historic",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartmani Pula Arena",
+            "tags": [
+                "apartment",
+                "city_center",
+                "near_attractions",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "SWEET APARTMENT TONY",
+            "tags": [
+                "apartment",
+                "free_parking",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Fortin-Apartments Stinjan",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartments Villa Bubi",
+            "tags": [
+                "apartment",
+                "near_beach",
+                "free_parking",
+                "pet_friendly",
+                "family_friendly",
+                "wheelchair_accessible"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Park Plaza Arena Pula",
+            "tags": [
+                "hotel",
+                "coastal",
+                "near_beach",
+                "pool",
+                "wellness",
+                "free_parking",
+                "family_friendly",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "camp_site",
+        "properties": {
+            "name": "Arena Stoja",
+            "tags": [
+                "camp",
+                "family_friendly",
+                "coastal",
+                "near_beach",
+                "pet_friendly"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park \u017ertava fa\u0161izma",
+            "tags": [
+                "park",
+                "family_friendly",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Turtian",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park pod Arenom",
+            "tags": [
+                "park",
+                "historic",
+                "near_attractions",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "monument",
+        "properties": {
+            "name": "Slavoluk Sergijevaca",
+            "tags": [
+                "monument",
+                "roman",
+                "historic",
+                "landmark",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "city_gate",
+        "properties": {
+            "name": "Dvojna vrata",
+            "tags": [
+                "city_gate",
+                "monument",
+                "roman",
+                "historic",
+                "city_center",
+                "landmark"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Grand Hotel Brioni Pula",
+            "tags": [
+                "hotel",
+                "coastal",
+                "near_beach",
+                "pool",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park kralja Zvonimira",
+            "tags": [
+                "park",
+                "city_center",
+                "playground",
+                "family_friendly",
+                "memorial"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Ovine",
+            "tags": [
+                "fortress",
+                "historic",
+                "military_history",
+                "coastal"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park Sergio Endrigo",
+            "tags": [
+                "park",
+                "memorial",
+                "near_attractions",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Park \u017ertava Vergarole",
+            "tags": [
+                "park",
+                "memorial",
+                "historic",
+                "monument",
+                "remembrance",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Art Hostel Pipi\u0161trelo",
+            "tags": [
+                "hostel",
+                "city_center",
+                "family_friendly",
+                "pet_friendly",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "crkva sv. Marije",
+            "tags": null
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Havajska",
+            "tags": [
+                "beach",
+                "pebble",
+                "crowdy"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Borcima narodnooslobodila\u010dke borbe i \u017ertvama fa\u0161izma 1941-1945",
+            "tags": [
+                "artwork",
+                "monument",
+                "memorial",
+                "sculpture",
+                "historic",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "HI Hostel Pula",
+            "tags": [
+                "hostel",
+                "coastal",
+                "near_beach",
+                "free_parking",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Tegetthoff",
+            "tags": [
+                "fortress",
+                "historic",
+                "military_history",
+                "coastal",
+                "closed_area",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Ambrela Beach",
+            "tags": [
+                "beach",
+                "pebble",
+                "crowdy",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Battery San Giovanni",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Neptun",
+            "tags": [
+                "hotel",
+                "national_park",
+                "historic",
+                "family_friendly",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Hotel Karmen",
+            "tags": [
+                "hotel",
+                "national_park",
+                "island",
+                "historic",
+                "coastal",
+                "near_beach",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "\u010cam\u010darnica",
+            "tags": [
+                "museum",
+                "national_park",
+                "island",
+                "historic",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Kupelwieserov mir",
+            "tags": null
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Rimska vila u uvali Verige",
+            "tags": [
+                "archeological_site",
+                "roman",
+                "historic",
+                "national_park",
+                "island",
+                "landmark"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Vila Lovorka",
+            "tags": [
+                "hotel",
+                "villa",
+                "national_park",
+                "island",
+                "garden",
+                "family_friendly",
+                "coastal",
+                "near_beach"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Vila Dubravka",
+            "tags": [
+                "hotel",
+                "villa",
+                "national_park",
+                "island",
+                "pool",
+                "coastal",
+                "near_beach",
+                "family_friendly",
+                "pet_friendly"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Vila Primorka",
+            "tags": [
+                "hotel",
+                "villa",
+                "national_park",
+                "island",
+                "family_friendly",
+                "pet_friendly",
+                "coastal",
+                "near_beach",
+                "historic"
+            ]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Brioni",
+            "tags": [
+                "beach",
+                "family_friendly",
+                "pebble",
+                "concrete",
+                "rocky"
+            ]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Fort Stoja",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "fountain",
+        "properties": {
+            "name": "Maketa Pule",
+            "tags": [
+                "tactile_model",
+                "city_center",
+                "interactive",
+                "family_friendly",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Park Plaza Histria Pula",
+            "tags": [
+                "hotel",
+                "coastal",
+                "near_beach",
+                "free_parking",
+                "pool",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Fort Peneda",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history",
+                "national_park",
+                "island",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "marina",
+        "properties": {
+            "name": "ACI Marina Pula",
+            "tags": [
+                "marina",
+                "city_center",
+                "restaurant",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT MUDROSTI I ZNANJA",
+            "tags": [
+                "attraction",
+                "labyrinth",
+                "meditative",
+                "nature",
+                "stone"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT POVEZANOSTI",
+            "tags": [
+                "attraction",
+                "labyrinth",
+                "meditative",
+                "nature",
+                "stone"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT ENERGIJE",
+            "tags": [
+                "attraction",
+                "labyrinth",
+                "meditative",
+                "nature",
+                "stone"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT OSJE\u0106AJA",
+            "tags": [
+                "attraction",
+                "labyrinth",
+                "meditative",
+                "nature",
+                "stone"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "LABIRINT MO\u0106I",
+            "tags": [
+                "attraction",
+                "labyrinth",
+                "meditative",
+                "nature",
+                "stone"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Istarski magarac",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Istarsko govedo - Bo\u0161karin",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Otisci stopala dinosaura",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Stara maslina (ulika)",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Istarska ovca",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Rimska vila u uvali Verige",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "\u010cama\u010darnica, 1902.g.",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Koza",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Etno park",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Stara maslina (ulika)",
+            "tags": [
+                "attraction",
+                "ancient",
+                "mediterranean",
+                "national_park",
+                "nature"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Bizantinski kastrum",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Agripinina ku\u0107a",
+            "tags": [
+                "archeological_site",
+                "roman",
+                "historic",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "aquarium",
+        "properties": {
+            "name": "Aquarium Pula",
+            "tags": [
+                "aquarium",
+                "fortress",
+                "family_friendly",
+                "historic",
+                "near_beach"
+            ]
+        }
+    },
+    {
+        "type": "camp_site",
+        "properties": {
+            "name": "Fratarski",
+            "tags": [
+                "camp",
+                "island",
+                "family_friendly",
+                "nature"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Zlati\u0107ev trg",
+            "tags": [
+                "park",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Brioni Minor",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history",
+                "national_park",
+                "island",
+                "events"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Malo rimsko kazali\u0161te",
+            "tags": [
+                "archaeological_site",
+                "roman",
+                "historic",
+                "events",
+                "concerts",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Tvr\u0111ava Muzil",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "coastal",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Utvrda San Michele",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history",
+                "closed_area",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "fort",
+        "properties": {
+            "name": "Fort Grosso",
+            "tags": [
+                "fortress",
+                "historic",
+                "hilltop",
+                "military_history"
+            ]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "ru\u0161evine Hidrobaze",
+            "tags": [
+                "ruins",
+                "historic",
+                "near_beach"
+            ]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Fort Kaiser Franz",
+            "tags": [
+                "fortress",
+                "historic",
+                "coastal",
+                "military_history",
+                "island",
+                "closed_area"
+            ]
+        }
+    },
+    {
+        "type": "yes",
+        "properties": {
+            "name": "Batterie Grosso",
+            "tags": "gun_emplacement"
+        }
+    },
+    {
+        "type": "playground",
+        "properties": {
+            "name": "Dje\u010dje igrali\u0161te Vi\u0161ka ulica",
+            "tags": [
+                "playground",
+                "family_friendly",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Lost Beach",
+            "tags": [
+                "beach",
+                "sandy",
+                "pet_friendly",
+                "nature",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Povijesni i pomorski muzej Istre",
+            "tags": [
+                "museum",
+                "historic",
+                "city_center",
+                "fortress",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Pla\u017ea Jupiter",
+            "tags": [
+                "beach",
+                "island",
+                "stone",
+                "paved",
+                "national_park",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "beach",
+        "properties": {
+            "name": "Pla\u017ea Saluga",
+            "tags": [
+                "beach",
+                "family_friendly",
+                "national_park",
+                "sand",
+                "paved",
+                "playground",
+                "island",
+                "wheelchair_accessible"
+            ]
+        }
+    },
+    {
+        "type": "park",
+        "properties": {
+            "name": "Verudela Art Park",
+            "tags": [
+                "park",
+                "sculpture",
+                "family_friendly",
+                "near_beach"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Tourist Info Centre",
+            "tags": [
+                "information",
+                "office",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Fort Valmaggiore",
+            "tags": [
+                "fortress",
+                "historic",
+                "military_history",
+                "near_beach"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Mozaik - Ka\u017enjavanje Dirke",
+            "tags": [
+                "archeological_site",
+                "roman",
+                "historic",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "city_gate",
+        "properties": {
+            "name": "Herkulova vrata",
+            "tags": [
+                "city_gate",
+                "monument",
+                "roman",
+                "historic",
+                "city_center",
+                "landmark"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Stara parna lokomotiva",
+            "tags": [
+                "attraction",
+                "historic",
+                "industrial"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "MEMO Museum of good Memories",
+            "tags": [
+                "museum",
+                "interactive",
+                "family_friendly",
+                "near_attractions",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Vergarolla 18.8.1946 13h",
+            "tags": "stone"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "1.1.1951",
+            "tags": null
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Zerostrasse",
+            "tags": [
+                "museum",
+                "historic",
+                "military_history",
+                "city_center",
+                "near_attractions",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "James Joyce",
+            "tags": [
+                "artwork",
+                "statue",
+                "historic",
+                "city_center",
+                "landmark",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Arena Pula",
+            "tags": null
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Arsenal",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Omir Bed & Breakfast",
+            "tags": [
+                "hotel",
+                "city_center",
+                "near_attractions",
+                "pet_friendly",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Antonio Smareglia",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Spomenik streljanim mornarima",
+            "tags": [
+                "sculpture",
+                "monument",
+                "memorial",
+                "historic",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Rimski bunar",
+            "tags": "water_well"
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Grobljanska crkva sv. Antuna",
+            "tags": [
+                "ruins",
+                "historic",
+                "church",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Josip Broz Tito",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Jurica Kalac",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Tonka Lorencin",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Olga Ban",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Giulio Revelante",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Ru\u017ea Petrovi\u0107",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Vladimir Gortan",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Ivan Jadre\u0161ko",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Neven Kirac",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Slavko Grubi\u0161a",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "viewpoint",
+        "properties": {
+            "name": "Vidikovac Javornik",
+            "tags": [
+                "viewpoint",
+                "national_park",
+                "island",
+                "historic",
+                "nature"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Maj\u010dina ljubav",
+            "tags": "sculpture"
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Sfinga Verudela",
+            "tags": [
+                "apartment",
+                "near_beach",
+                "free_parking",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Villa Nicole",
+            "tags": [
+                "guest_house",
+                "villa",
+                "pool",
+                "wellness",
+                "family_friendly",
+                "free_parking",
+                "pet_friendly",
+                "garden"
+            ]
+        }
+    },
+    {
+        "type": "viewpoint",
+        "properties": {
+            "name": "Cliff Diving",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Mar Mar Apartments",
+            "tags": [
+                "apartment",
+                "free_parking",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Juraj Dobrila",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Matko Laginja",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Poginulim braniteljima u Domovinskom ratu",
+            "tags": "sculpture"
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Hostel Enjoy",
+            "tags": null
+        }
+    },
+    {
+        "type": "museum",
+        "properties": {
+            "name": "Istrian Olive Oil Museum",
+            "tags": [
+                "museum",
+                "interactive",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Avion-vjetrokaz",
+            "tags": [
+                "attraction",
+                "aviation"
+            ]
+        }
+    },
+    {
+        "type": "castle",
+        "properties": {
+            "name": "Batterie Zonchi",
+            "tags": "defensive"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "\u010cetiri elementa",
+            "tags": [
+                "memorial",
+                "sculpture",
+                "near_beach",
+                "coastal"
+            ]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Spomenik Vladimiru Gortanu",
+            "tags": [
+                "sculpture",
+                "memorial",
+                "monument",
+                "historic",
+                "near_beach",
+                "coastal"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Titov Cadillac",
+            "tags": [
+                "attraction",
+                "museum",
+                "national_park",
+                "historic",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Bazilika sv. Marije",
+            "tags": null
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Il nostro giornale",
+            "tags": "plaque"
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "kayak tours | pulsevents.hr",
+            "tags": [
+                "attraction",
+                "kayaking",
+                "coastal"
+            ]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Spomenik radnicima brodogradili\u0161ta",
+            "tags": [
+                "sculpture",
+                "memorial",
+                "artwork",
+                "monument",
+                "historic",
+                "coastal"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Baretini - Studio Lungomare",
+            "tags": [
+                "apartment",
+                "near_beach",
+                "free_parking"
+            ]
+        }
+    },
+    {
+        "type": "sport",
+        "properties": {
+            "name": "Kayak Centar Pula",
+            "tags": [
+                "sports",
+                "kayaking",
+                "coastal",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Sign For Bottlenose Dolpin",
+            "tags": "guidepost"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Paula von Preradovi\u0107",
+            "tags": [
+                "plaque",
+                "memorial",
+                "historic"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Tumul od kamenih plo\u010da",
+            "tags": "tumulus"
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "\u017dena s mijehom",
+            "tags": [
+                "artwork",
+                "sculpture",
+                "island",
+                "national_park",
+                "monument"
+            ]
+        }
+    },
+    {
+        "type": "zoo",
+        "properties": {
+            "name": "Fazanerija",
+            "tags": [
+                "zoo",
+                "animals",
+                "family_friendly",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Robert Koch",
+            "tags": [
+                "memorial",
+                "plaque",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Josip Broz Tito",
+            "tags": "bust"
+        }
+    },
+    {
+        "type": "playground",
+        "properties": {
+            "name": "McDonald's PlayPlace",
+            "tags": [
+                "playground",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Studio 7even Ground Floor",
+            "tags": [
+                "apartment",
+                "family_friendly",
+                "free_parking"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Spomenik Sonyju",
+            "tags": [
+                "sculpture",
+                "memorial",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "attraction",
+        "properties": {
+            "name": "Tragovi dinosaura",
+            "tags": [
+                "attraction",
+                "geopaleontological_site",
+                "prehistoric",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Golub mira",
+            "tags": [
+                "artwork",
+                "sculpture",
+                "memorial",
+                "national_park",
+                "island"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "In vivo veritas",
+            "tags": "statue"
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Vea Histria Apartments Pula",
+            "tags": [
+                "apartment",
+                "family_friendly"
+            ]
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Apartment Sun\u010dica",
+            "tags": [
+                "apartment",
+                "family_friendly",
+                "garden",
+                "free_parking",
+                "playground"
+            ]
+        }
+    },
+    {
+        "type": "archaeological_site",
+        "properties": {
+            "name": "Rimski mauzolej",
+            "tags": [
+                "archaeological_site",
+                "roman",
+                "ancient",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Marko Maruli\u0107",
+            "tags": [
+                "statue",
+                "sculpture",
+                "monument",
+                "park",
+                "artwork",
+                "city_center"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Park Plaza Verudela",
+            "tags": [
+                "resort",
+                "apartments",
+                "family_friendly",
+                "pool",
+                "near_beach",
+                "free_parking",
+                "coastal"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "\u010cetvrt Sv. Teodora u Puli",
+            "tags": [
+                "board",
+                "archaeological_site",
+                "historic",
+                "city_center",
+                "near_attractions",
+                "roman"
+            ]
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Ciklame",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "memorial",
+        "properties": {
+            "name": "Lino Mariani",
+            "tags": [
+                "bust",
+                "memorial",
+                "historic",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "hostel",
+        "properties": {
+            "name": "Sol Garden - Hostel with a Soul",
+            "tags": [
+                "hostel",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Bron\u010danodobna nekropola",
+            "tags": null
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Labirintski ulaz u Gradinu",
+            "tags": null
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Bron\u010danodobna gradina",
+            "tags": null
+        }
+    },
+    {
+        "type": "ruins",
+        "properties": {
+            "name": "Vidikovac Opatija (ostaci)",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartment Falu",
+            "tags": [
+                "apartment",
+                "family_friendly",
+                "pool",
+                "playground",
+                "free_parking"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartments Antons",
+            "tags": [
+                "apartment",
+                "adults_only",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "artwork",
+        "properties": {
+            "name": "Mate Parlov",
+            "tags": [
+                "sculpture",
+                "statue",
+                "monument",
+                "city_center",
+                "near_attractions"
+            ]
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Ribarska Koliba Resort",
+            "tags": [
+                "hotel",
+                "resort",
+                "coastal",
+                "family_friendly",
+                "free_parking",
+                "pool",
+                "restaurant",
+                "events"
+            ]
+        }
+    },
+    {
+        "type": "ship",
+        "properties": {
+            "name": "Lugi",
+            "tags": null
+        }
+    },
+    {
+        "type": "information",
+        "properties": {
+            "name": "Staza 308 Route",
+            "tags": "board"
+        }
+    },
+    {
+        "type": "hotel",
+        "properties": {
+            "name": "Modo",
+            "tags": [
+                "hotel",
+                "seaside",
+                "near_beach",
+                "family_friendly",
+                "free_parking",
+                "restaurant"
+            ]
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Apartman Elis",
+            "tags": null
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Villa 109",
+            "tags": null
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "Villa 116",
+            "tags": null
+        }
+    },
+    {
+        "type": "guest_house",
+        "properties": {
+            "name": "J\u00edrovcov\u00e1 - \u0160tinjan",
+            "tags": null
+        }
+    },
+    {
+        "type": "apartment",
+        "properties": {
+            "name": "Funcic Apartments",
+            "tags": [
+                "apartment",
+                "pool",
+                "family_friendly",
+                "garden",
+                "free_parking"
+            ]
+        }
+    },
+    {
+        "type": "chalet",
+        "properties": {
+            "name": "Villa Elite",
+            "tags": [
+                "chalet",
+                "villa",
+                "pool",
+                "family_friendly",
+                "free_parking",
+                "near_beach",
+                "playground"
+            ]
+        }
+    }
+]
