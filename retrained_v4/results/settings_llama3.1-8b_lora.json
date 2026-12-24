@@ -1,0 +1,19 @@
+{
+  "configuration": "llama3.1-8b_lora",
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "adapter": "retrained_v4/adapters/lora-llama3.1",
+  "adapter_sha256": "c061b3b42c49ea5b25f6cefde4e1d07d0b4d727895d1ee07095f696d3b6af781",
+  "prompts_sha256": "9bf4981d7222a97bd868cab0bade5ae53785a3ac099c3e5326b9a037b5de9fe0",
+  "backend": "transformers generate()",
+  "quantization": "4-bit NF4, double quantization",
+  "compute_dtype": "bfloat16",
+  "non_quantized_layers_dtype": "bfloat16",
+  "autocast": "bfloat16",
+  "attention": "sdpa",
+  "decoding": "greedy (do_sample=False, num_beams=1)",
+  "seed": "not used (greedy)",
+  "max_new_tokens": 1024,
+  "batch_size": 1,
+  "chat_template_date": "26 Jul 2024"
+}
