@@ -14,6 +14,7 @@ Code and data for the paper by Luka Sever, Ratomir Karlović, Sandi Baressi Šeg
 | `original_scripts/` | Scripts of the original run: reference responses, training and inference, with three job files, and the script for Figure 2. |
 | `Final_results/` | Answers of the original run: the `base_eval_results` and `adapter_eval_rows` files of the two Llama models. |
 | `inference_v3/` | Additional run with identical inputs: scripts, shared records and prompts (`inputs/`), settings and answers (`responses/`), and the scripts for the tables. |
+| `annotations/` | Labels of the three annotators of the test answers (`test_labels.csv`) and the script for Tables 8, 9 and 11. |
 | `retrained_v4/` | Retraining with the corrected pipeline: scripts, training metrics, settings and answers. |
 
 Other files in this repository were not used for the paper, including the later versions of the scripts for the reference responses, training and inference in the main folder.
@@ -47,10 +48,10 @@ The scripts that built the FAISS index and divided the data into splits are not 
 | 5 Settings of each adapter type | No script | Settings in the two training scripts |
 | 6 Training results | The two training scripts in `original_scripts/` | They print the number of parameters and write the times and losses to `training_metrics.json`. These files of the original adapters are not public. |
 | 7 Quality of the retrieved records | `inference_v3/table_checks.py` | Original records, test split, zero-shot answers in `Final_results/` |
-| 8 Agreement | No script | Labels of the three annotators (not public) |
-| 9 Distribution of the labels | No script | Labels of the three annotators (not public) |
-| 10 Planned comparisons | `inference_v3/table10_grouped.py` | Labels of the three annotators (not public), test split |
-| 11 Acceptance for each annotator | No script | Labels of the three annotators (not public) |
+| 8 Agreement | `annotations/label_tables.py` | `annotations/test_labels.csv` |
+| 9 Distribution of the labels | `annotations/label_tables.py` | `annotations/test_labels.csv` |
+| 10 Planned comparisons | `inference_v3/table10_grouped.py` | `annotations/test_labels.csv`, test split |
+| 11 Acceptance for each annotator | `annotations/label_tables.py` | `annotations/test_labels.csv` |
 | 12 Copied and unfinished responses | `inference_v3/table_checks.py` | Original records, test split, six answer files in `Final_results/` |
 | 13 Content of the responses | `inference_v3/table_checks.py` | Same as Table 12 |
 | 14 Additional run | `inference_v3/table_checks.py` with `--v3-dir` | Original records, test split, shared retrieval, answers in `inference_v3/responses/` |
@@ -59,13 +60,27 @@ The scripts that built the FAISS index and divided the data into splits are not 
 | 17 Differences, retrained adapters | `retrained_v4/make_tables_v4.py` | Output of `table_checks.py` for the three runs, test split |
 | Figure 2 Fleiss' kappa | `original_scripts/make_fig_kappa.py` | Values of Table 8, typed into the script |
 
-The scripts for Tables 7 and 12 to 17 were run with the original files. They cannot be run with the cleaned public copies (see the next section).
+The scripts for Tables 7 and 12 to 17 were run with the original files. They cannot be run with the cleaned public copies (see "What was removed or left out").
+
+## Labels of the test answers
+
+`annotations/test_labels.csv` has one row for each configuration and question, with the labels of the three annotators: 1 (agree), 0 (neither) or -1 (disagree). `question_id` is the `User_ID` in `split_3_non_matching.csv`.
+
+One label is missing: question 2710, Llama 3.2 3B (LoRA), annotator 1. The cell is empty in the file. The label was counted as 1 in the paper, and the scripts do the same.
+
+Run these commands in the main folder:
+
+```
+python annotations/label_tables.py
+python inference_v3/table10_grouped.py --split split_3_non_matching.csv --labels annotations/test_labels.csv
+```
+
+The first command makes Tables 8, 9 and 11, and the second makes Table 10. The limits of the confidence intervals and the bootstrap p-values can differ slightly from the paper in the last digit, because they come from random resampling.
 
 ## What was removed or left out
 
 - **Descriptions, ratings and reviews of the POIs.** They come from third-party review sites and may not be redistributed. They were removed from the POI files, records and prompts. Copied passages in the generated texts were replaced with `[third-party text removed]`, and email addresses with `[email removed]`. In `Relevant_Information`, only the names of the POIs are kept. The `prompt_sha256` values belong to the original prompts. As a result, the index cannot be built again, training and inference cannot be repeated with the same inputs, and the scripts for Tables 7 and 12 to 17 cannot be run: `table_checks.py` needs the ratings and stops without them.
 - **The two original LoRA adapters.** They are not in the release. They were trained to reproduce POI records that include third-party review texts. As a result, the answers of the original LoRA adapters cannot be generated again. This concerns the LoRA rows of Tables 12 to 15 and the comparison of the retrained LoRA adapters with the original ones in Table 17. The cleaned answers are public.
-- **The labels of the three annotators of the test answers.** They are available from the corresponding author on reasonable request. Without them, Tables 8 to 11 and the values in Figure 2 cannot be reproduced.
 - **Access token and proxy addresses** in the job files were replaced with `<HF_TOKEN>` and `<PROXY_ADDRESS>`.
 
 ## Licences

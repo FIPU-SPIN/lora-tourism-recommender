@@ -4,18 +4,16 @@ By query: bootstrap over the 1521 queries. Grouped: bootstrap over the different
 queries with the same text are drawn together. The second test on majority labels is McNemar's exact test by
 query, and a sign-flip test that flips all queries with the same text together when grouped. Holm for nine tests."""
 import argparse, collections, csv, math, re, sys
-import numpy as np, openpyxl
+import numpy as np
 csv.field_size_limit(10**9); sys.stdout.reconfigure(encoding="utf-8")
-ap = argparse.ArgumentParser(); ap.add_argument("--split", required=True); ap.add_argument("--book", required=True); ap.add_argument("--reps", type=int, default=20000); a = ap.parse_args()
-SH = {"8B ZS": "base_Llama-3_1-8B-Instruct", "8B LoRA": "lora-llama3.1", "8B IA3": "IA3-llama3.1", "3B ZS": "base_Llama-3_2-3B-Instruct", "3B LoRA": "lora-llama3.2", "3B IA3": "IA3-llama3.2"}
+ap = argparse.ArgumentParser(); ap.add_argument("--split", required=True); ap.add_argument("--labels", required=True); ap.add_argument("--reps", type=int, default=20000); a = ap.parse_args()
+NAMES = {"8B ZS": "Llama 3.1 8B (zero-shot)", "8B LoRA": "Llama 3.1 8B (LoRA)", "8B IA3": "Llama 3.1 8B (IA3)", "3B ZS": "Llama 3.2 3B (zero-shot)", "3B LoRA": "Llama 3.2 3B (LoRA)", "3B IA3": "Llama 3.2 3B (IA3)"}
 PAIRS = [("8B LoRA", "8B ZS"), ("8B IA3", "8B ZS"), ("3B LoRA", "3B ZS"), ("3B IA3", "3B ZS"), ("8B LoRA", "8B IA3"), ("3B LoRA", "3B IA3"), ("8B ZS", "3B ZS"), ("8B LoRA", "3B LoRA"), ("8B IA3", "3B IA3")]
-PUB = ["3.1 [-0.1, 6.3] 0.112 0.082", "18.1 [15.3, 20.8] <0.001 <0.001", "-1.9 [-5.0, 1.3] 0.256 0.755", "19.3 [16.3, 22.2] <0.001 <0.001", "-14.9 [-17.4, -12.6] <0.001 <0.001", "-21.1 [-23.8, -18.4] <0.001 <0.001", "4.1 [1.8, 6.3] 0.004 <0.001", "9.1 [6.3, 11.8] <0.001 <0.001", "2.8 [0.8, 4.9] 0.018 0.062"]
+PUB = ["3.1 [-0.1, 6.3] 0.112 0.082", "18.1 [15.3, 20.8] <0.001 <0.001", "-1.9 [-5.0, 1.3] 0.256 0.755", "19.3 [16.3, 22.2] <0.001 <0.001", "-14.9 [-17.4, -12.6] <0.001 <0.001", "-21.1 [-23.8, -18.4] <0.001 <0.001", "4.1 [1.8, 6.3] 0.004 <0.001", "9.1 [6.3, 11.8] <0.001 <0.001", "2.8 [0.8, 4.9] 0.018 0.061"]
 rows = list(csv.DictReader(open(a.split, encoding="utf-8", newline=""))); order = [r["User_ID"] for r in rows]; Q = {r["User_ID"]: r["User_Input"].strip() for r in rows}; assert len(Q) == 1521
-# The final workbook holds only labels, so row k belongs to question k of the test split (checked with the copied-record shares in the paper).
-wb = openpyxl.load_workbook(a.book, read_only=True, data_only=True); L = {}
-for c, s in SH.items():
-    it = wb[s].iter_rows(values_only=True); h = list(next(it)); an = [j for j, x in enumerate(h) if x and "ovori" in str(x)]; R = [r for r in it if any(r[j] is not None for j in an)]
-    assert len(an) == 3 and len(R) == 1521, (c, len(an), len(R)); L[c] = np.array([[int(float(r[j])) for j in an] for r in R]); assert np.isin(L[c], (-1, 0, 1)).all()
+# Labels from annotations/test_labels.csv. The one missing label is counted as 1, as in the paper.
+T = {(r["configuration"], r["question_id"]): [int(r[f"annotator_{i}"] or 1) for i in (1, 2, 3)] for r in csv.DictReader(open(a.labels, encoding="utf-8", newline=""))}
+L = {c: np.array([T[n, q] for q in order]) for c, n in NAMES.items()}; assert len(T) == 6 * 1521 and all(np.isin(x, (-1, 0, 1)).all() for x in L.values())
 share = {c: (x == 1).mean(1) for c, x in L.items()}; major = {c: ((x == 1).sum(1) >= 2).astype(int) for c, x in L.items()}
 texts = [Q[q] for q in order]; u = {t: k for k, t in enumerate(dict.fromkeys(texts))}; g = np.array([u[t] for t in texts]); size = np.bincount(g).astype(float); G = len(size)
 print(f"queries {len(order)}, different question texts {G}, texts used once {(size == 1).sum()}, largest groups {sorted(size.astype(int), reverse=True)[:8]}; different texts ignoring case and punctuation {len({re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip() for t in texts})}")
