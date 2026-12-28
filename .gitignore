@@ -1,8 +1,10 @@
 venv/
 
 *.pbs
+!original_scripts/*.pbs
 .github/agents/ai-engineer-model-testing.agent.md
-__pycache__/prompt-eval-tourism.cpython-36.pyc
+__pycache__/
+*.pyc
 
 
 tourism_prompt_eval.*

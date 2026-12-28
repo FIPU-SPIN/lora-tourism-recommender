@@ -1,0 +1,57 @@
+#!/bin/bash
+#PBS -N base_eval_min
+#PBS -q gpu
+#PBS -l select=1:ncpus=16:ngpus=2:mem=128gb
+#PBS -l walltime=72:00:00
+#PBS -j oe
+
+cd $PBS_O_WORKDIR
+
+export http_proxy="<PROXY_ADDRESS>"
+export https_proxy="<PROXY_ADDRESS>"
+
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+export TOKENIZERS_PARALLELISM=false
+export CUDA_DEVICE_ORDER=PCI_BUS_ID
+
+if [[ -n "${CUDA_VISIBLE_DEVICES:-}" && "${CUDA_VISIBLE_DEVICES}" == *GPU-* ]]; then
+    IFS=',' read -r -a _gpu_ids <<< "${CUDA_VISIBLE_DEVICES}"
+    if [[ ${#_gpu_ids[@]} -gt 0 ]]; then
+        _last_idx=$((${#_gpu_ids[@]} - 1))
+        export CUDA_VISIBLE_DEVICES="$(seq -s, 0 ${_last_idx})"
+        echo "Remapped CUDA_VISIBLE_DEVICES: ${CUDA_VISIBLE_DEVICES}"
+    fi
+fi
+
+export HF_TOKEN="<HF_TOKEN>"
+
+module purge
+module load utils/python/3.12.2
+module load gcc/12.1.0
+
+source venv/bin/activate
+
+echo "Checking required packages (install once via: pip install -r requirements.txt)..."
+python3 -c "import torch, transformers, accelerate, sentence_transformers, faiss, bitsandbytes" || {
+    echo "Missing dependencies. Run: source venv/bin/activate && pip install -r requirements.txt"
+    exit 1
+}
+echo "Dependency check done."
+
+echo "======================================================"
+echo " Tourism base eval – $(hostname)"
+echo " GPU : $(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null | head -1)"
+echo " Start : $(date)"
+echo "======================================================"
+
+torchrun --standalone --nproc_per_node=2 base-eval-tourism.py \
+    --faiss-index    faiss_index.bin \
+    --chunks-file    chunks.npy \
+    --output-dir     ./base_results \
+    --retrieval-top-k 5 \
+    --max-new-tokens  300 \
+    --save-every      25
+
+echo "======================================================"
+echo " Done : $(date)"
+echo "======================================================"

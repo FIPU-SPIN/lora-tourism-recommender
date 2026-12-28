@@ -19,3 +19,6 @@ results_inference_v3/full/*
 # new responses, cleaned copies
 !responses/
 !responses/responses_*.jsonl
+# shared records and prompts, cleaned copies
+!inputs/
+!inputs/shared_*.jsonl

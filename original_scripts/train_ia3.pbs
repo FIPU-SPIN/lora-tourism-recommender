@@ -1,0 +1,67 @@
+#!/bin/bash
+#PBS -N tourism_ia3_train_min
+#PBS -q gpu
+#PBS -l select=1:ncpus=16:ngpus=2:mem=128gb
+#PBS -l walltime=04:00:00
+#PBS -j oe
+
+cd $PBS_O_WORKDIR
+
+export http_proxy="<PROXY_ADDRESS>"
+export https_proxy="<PROXY_ADDRESS>"
+
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+export TOKENIZERS_PARALLELISM=false
+export CUDA_DEVICE_ORDER=PCI_BUS_ID
+
+if [[ -n "${CUDA_VISIBLE_DEVICES:-}" && "${CUDA_VISIBLE_DEVICES}" == *GPU-* ]]; then
+    IFS=',' read -r -a _gpu_ids <<< "${CUDA_VISIBLE_DEVICES}"
+    if [[ ${#_gpu_ids[@]} -gt 0 ]]; then
+        _last_idx=$((${#_gpu_ids[@]} - 1))
+        export CUDA_VISIBLE_DEVICES="$(seq -s, 0 ${_last_idx})"
+        echo "Remapped CUDA_VISIBLE_DEVICES: ${CUDA_VISIBLE_DEVICES}"
+    fi
+fi
+
+export HF_TOKEN="<HF_TOKEN>"
+
+module purge
+module load utils/python/3.12.2
+module load gcc/12.1.0
+
+source venv/bin/activate
+
+echo "Checking required packages (install once via: pip install -r requirements.txt)..."
+python3 -c "import torch, transformers, peft, trl, datasets, pandas, sentence_transformers, faiss" || {
+    echo "Missing dependencies. Run: source venv/bin/activate && pip install -r requirements.txt"
+    exit 1
+}
+echo "Dependency check done."
+
+echo "======================================================"
+echo " Tourism IA3 adapter training - $(hostname)"
+echo " GPU : $(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null | head -1)"
+echo " Start : $(date)"
+echo "======================================================"
+
+torchrun --standalone --nproc_per_node=2 train_recommendation_adapters_ia3.py \
+    --model-ids "meta-llama/Meta-Llama-3.1-8B-Instruct,meta-llama/Llama-3.2-3B-Instruct,Qwen/Qwen3-4B" \
+    --train-dataset-file split_1_both1_2609.csv \
+    --eval-dataset-file split_2_both1_870.csv \
+    --faiss-index faiss_index.bin \
+    --chunks-file chunks.npy \
+    --embed-model sentence-transformers/all-mpnet-base-v2 \
+    --retrieval-top-k 5 \
+    --output-root ./adapters_results/ollama/checkpoints \
+    --adapters-dir ./adapters_results/ollama/adapters \
+    --num-train-epochs 3 \
+    --per-device-train-batch-size 1 \
+    --per-device-eval-batch-size 1 \
+    --gradient-accumulation-steps 8 \
+    --max-length 512 \
+    --learning-rate 2e-4 \
+    --bf16
+
+echo "======================================================"
+echo " Done : $(date)"
+echo "======================================================"
