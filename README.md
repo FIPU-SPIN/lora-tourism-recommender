@@ -17,6 +17,8 @@ Code and data for the paper by Luka Sever, Ratomir Karlović, Sandi Baressi Šeg
 | `annotations/` | Labels of the three annotators of the test answers (`test_labels.csv`) and the script for Tables 8, 9 and 11. |
 | `retrained_v4/` | Retraining with the corrected pipeline: scripts, training metrics, settings and answers. |
 
+All users in this repository are invented. Their names, ages, nationalities and preferences were generated at random by generate_profiles.py and do not refer to real people. The names also appear in the prompts and in the generated answers. They have no connection to the authors or the annotators.
+
 Other files in this repository were not used for the paper, including the later versions of the scripts for the reference responses, training and inference in the main folder.
 
 The adapter weights are attached to [release v1.0](https://github.com/FIPU-SPIN/lora-tourism-recommender/releases/tag/v1.0) of this repository.
